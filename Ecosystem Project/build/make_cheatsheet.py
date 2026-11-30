@@ -74,7 +74,7 @@ para([("1.5 million acres · 2 seasons (wet May-Nov, dry Dec-Apr) · ~120-230 pa
 
 para([("Before you record", True)], size=12, after=1)
 for item in ["Replace [Your Name] on slide 1, and check the real due date in Canvas.",
-             "Practice out loud twice with a timer, then record in Canvas Studio with the slides showing.",
+             "Practice twice with a timer, then record with the slideshow full-screen and the notes and this sheet closed.",
              "Upload BOTH the PowerPoint (it cites 8 sources on slide 15) and the video."]:
     p = d.add_paragraph(style="List Bullet"); p.paragraph_format.space_after = Pt(0)
     r = p.add_run(item); r.font.size = Pt(11)

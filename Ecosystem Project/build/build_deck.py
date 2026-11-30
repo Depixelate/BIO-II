@@ -631,7 +631,7 @@ pw = (12.13 - 0.3 * 3) / 4
 for i, (h1, col, items) in enumerate(phases):
     x = 0.6 + i * (pw + 0.3)
     ch_ = box(sl, x, 1.85, pw + (0.22 if i < 3 else 0), 0.85, fill=col, shape=MSO_SHAPE.CHEVRON if i else MSO_SHAPE.PENTAGON)
-    shape_text(ch_, [[B(h1)]], size=19, color=WHITE, align=PP_ALIGN.CENTER, margin=0.3)
+    shape_text(ch_, [[B(h1)]], size=19, color=WHITE, align=PP_ALIGN.CENTER, margin=0.12)
     box(sl, x, 2.9, pw, 3.0, fill=TINT_T if i % 2 == 0 else TINT_G, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.07)
     text(sl, x + 0.2, 3.1, pw - 0.4, 2.7, [{"runs": [N(it)], "bullet": True} for it in items], size=17,
          space_after=12)
