@@ -174,3 +174,16 @@ I read the slides in PowerPoint and handwrite notes on my iPad (OneNote, exporte
   - checksums before and after of every file that must stay untouched (the originals, any deck open in PowerPoint, decks not being rebuilt)
   - `qlmanage -t -s 800 -o <scratch dir> "<deck>"` renders a thumbnail with macOS Quick Look, not PowerPoint
 - Only if I ask for a PowerPoint check: copy the deck into `~/Library/Containers/com.microsoft.Powerpoint/Data/` (PowerPoint is sandboxed), open it with `osascript` wrapped in a time limit (`perl -e 'alarm 60; exec @ARGV' osascript ...`, since PowerPoint can hang if a dialog is open), close it without saving, and delete the copy.
+
+## Ecosystem project (Unit 5, Ch 44-47)
+
+- Ecosystem: the **Florida Everglades** (my choice, Nov 30, on Claude's recommendation as the easiest to build and to present). The assignment is in `rubric.txt` and `Eco Project Brainstorming Worksheet.docx`: the worksheet, then a PowerPoint (at least 8 slides, citing 3 sources), then a 5-10 minute Canvas Studio video. AI is allowed for every part, but I record the video myself, explaining without reading the slides.
+- Files are in `Ecosystem Project/`:
+  - `Eco Project Brainstorming Worksheet (filled).docx` (a copy; the original stays untouched)
+  - `Everglades Conservation Project.pptx` (talking points in the speaker notes)
+  - `Video Cheat Sheet.docx` (one page)
+- To rebuild, use `Ecosystem Project/build/` with a python-pptx and python-docx venv:
+  - `build_deck.py <build/img> <out.pptx>`
+  - `fill_worksheet.py <original worksheet> <out.docx> <build dir>`; the answers are in `worksheet_answers.py`
+  - `make_cheatsheet.py <out.docx>`
+- Photos are public-domain NPS and USFWS images from Wikimedia Commons (`credits.json`).
