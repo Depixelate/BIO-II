@@ -563,6 +563,112 @@ for num, y in [(194, 1.65 + 0.78), (195, 2.98 + 0.78)]:
     ln.top, ln.height = Inches(y), Inches(0.55)
     textbox(s, 6.7, y + 0.15, 1.6, 0.28, "flows south", 9, RGBColor(0x5B, 0x6A, 0x62))
 
+# ---------------------------------------------------------------- final pass: sentence titles, short on-screen text
+# (assertion-evidence titles; short phrases on screen because the narration explains them)
+def tb_starting(slide, start):
+    return [sh for sh in slide.shapes if sh.has_text_frame and sh.text_frame.text.startswith(start)][0]
+
+def cells_fill(slide, items, size=12):
+    for num, h, b in items:
+        headed(shape(slide, num), h, b, size=size)
+
+s = ALL[2]
+fill(shape(s, 189), ["The Everglades is a slow, wide river"])
+fill(tb_starting(s, "A huge"), ["Nicknamed the River of Grass: water creeps south from the lake, through sawgrass, to the sea."], size=10.5)
+
+s = ALL[3]
+fill(shape(s, 117), ["Inside: mostly sawgrass marsh"], size=22, color=DARK)
+fill(shape(s, 118), ["Sawgrass marsh, cypress swamps, tree islands, and mangroves at the coast (Ch 46.3)",
+                     "Subtropical: wet from May to November, dry from December to April",
+                     "Everglades National Park: 1.5 million acres at the southern end"], size=13)
+for p_ in shape(s, 118).text_frame.paragraphs:
+    for r in p_.runs: r.font.name = "Calibri"
+
+s = ALL[4]
+fill(shape(s, 200), ["Abiotic factors: water matters most"])
+cells_fill(s, [(201, "Water", "How deep it gets and how long it floods decide what grows"),
+               (202, "Climate", "Warm and sunny, with a rainy summer and a dry winter"),
+               (203, "Rock and soil", "Limestone under peat, which is dead sawgrass that rots slowly"),
+               (205, "Nutrients", "Very little phosphorus; native plants are adapted to that"),
+               (206, "Salinity", "Fresh inland, brackish (slightly salty) at the coast, salty in Florida Bay"),
+               (207, "Disturbances", "Fire, hurricanes and drought, which are density-independent (Ch 44.4)")], size=13)
+
+s = ALL[5]
+fill(shape(s, 108), ["Plants and animals: who lives here"])
+headed(shape(s, 109), "Plants", "Sawgrass (a sedge), cypress, three kinds of mangrove, tree islands, pine "
+       "rocklands and seagrass", size=13)
+headed(shape(s, 110), "Animals", "Wading birds, snail kites, crocodiles, manatees, deer, bobcats, fish and "
+       "insects", size=13)
+headed(shape(s, 111), "Two from the textbook", ["Alligator: a keystone species. Gator holes hold water in the dry "
+       "season (Ch 47.4).", "Florida panther: a K-strategist with a huge range and few young. About 120 to 230 in "
+       "2017 (Ch 44.5)."], size=13)
+
+s = ALL[6]
+fill(shape(s, 101), ["Microbes, protists and fungi feed the system"])
+headed(shape(s, 100), "Bacteria and archaea", ["Cyanobacteria in periphyton make food and fix nitrogen",
+       "Decomposer bacteria break down dead material", "Sulfate-reducing bacteria turn mercury into methylmercury",
+       "Methanogens (archaea) give off methane in the peat"], size=13)
+headed(shape(s, 102), "Protists and fungi", ["Diatoms and green algae in periphyton, the base of the food web",
+       "Protozoans eat bacteria", "Fungi decompose leaves and wood and form lichens"], size=13)
+
+s = ALL[7]
+fill(shape(s, 150), ["Energy moves up the food web"])
+
+s = ALL[9]
+fill(shape(s, 117), ["Burmese pythons spread fast"], size=22, color=DARK)
+fill(shape(s, 118), ["From Southeast Asia; most likely released or escaped pets",
+                     "Few predators, about 50 eggs at a time, eat almost anything",
+                     "Fast growth, like the exponential model (Ch 44.3)",
+                     "Invasive plants too: melaleuca and Brazilian pepper"], size=13)
+for p_ in shape(s, 118).text_frame.paragraphs:
+    for r in p_.runs: r.font.name = "Calibri"
+
+s = ALL[10]
+fill(tb_starting(s, "What the pythons"), ["Mammals crashed after pythons spread"], size=15)
+
+s = ALL[12]
+fill(shape(s, 82), ["Humans and manufacturing did the most damage"])
+fill(shape(s, 83), ["Canals drained it for farms and cities: 1,400+ miles of canals and levees, and over half "
+                    "the Everglades gone (Ch 47.3)",
+                    "Farm fertilizer adds phosphorus, so cattails crowd out sawgrass (Ch 45.3)",
+                    "Incinerators and power plants release mercury, which builds up in fish, birds and panthers "
+                    "(biomagnification, Ch 46.3)",
+                    "Roads split the habitat, and cars kill panthers"], size=13)
+
+s = ALL[14]
+fill(shape(s, 189), ["My plan has three goals"])
+fill(tb_starting(s, "Based on"), ["Following the textbook's restoration steps: start fast, copy nature, and aim for "
+                                  "sustainable development (Ch 47.4)"], size=10.5)
+
+s = ALL[15]
+headed(shape(s, 109), "Store", "Finish the EAA Reservoir south of Lake Okeechobee (due 2029)", size=13)
+headed(shape(s, 110), "Clean", "Expand the Stormwater Treatment Areas, built marshes that have cut phosphorus "
+       "about 80%", size=13)
+headed(shape(s, 111), "Flow", "Raise the Tamiami Trail onto bridges and fill old canals so water flows south", size=13)
+
+s = ALL[16]
+cells_fill(s, [(201, "Python removal", "Paid hunters, sniffer dogs, scout snakes, eDNA tests; 23,000+ removed since 2000"),
+               (202, "Pet amnesty", "Exotic pets turned in with no penalty instead of released"),
+               (203, "Insects for melaleuca", "Weevils and psyllids cut its seeds by up to 90% (biological control)"),
+               (205, "Controlled burns", "Planned fires that copy natural lightning fires"),
+               (206, "Panther crossings", "Underpasses, plus protected land that links habitats"),
+               (207, "Education", "The panther as a flagship species; less lawn fertilizer")], size=12)
+
+s = ALL[17]
+fill(shape(s, 150), ["Who I'd work with, and why"])
+
+s = ALL[18]
+fill(shape(s, 108), ["It can last, but expect pushback"])
+headed(shape(s, 109), "Why it should", ["Natural water flow lets the wetland do the work (Ch 47.4)",
+       "Proof: phosphorus down about 80%, melaleuca seeds down up to 90%"], size=13)
+headed(shape(s, 110), "Pushback", ["Cost: about $8 billion in 2000, about $23 billion now",
+       "Farm groups, flood worries, hard-to-find pythons"], size=13)
+headed(shape(s, 111), "Community and economy", ["Safer drinking water and fewer algae blooms",
+       "Jobs in construction, python removal and tourism", "Costs: taxes and some farmland"], size=13)
+
+s = ALL[19]
+fill(shape(s, 370), ["This is a 30-year job"])
+
 # ---------------------------------------------------------------- speaker notes = the video script
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from script_final import SCRIPT

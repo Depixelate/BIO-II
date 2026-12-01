@@ -78,6 +78,7 @@ The full how-to (workflow for a new chapter, data fields, figure rules, verifica
 - Equal quality across chapters and a final deep review before reporting apply to everything you make for me (printed notes, speaker notes, study guides), not just the printed notes (Nov 4).
 - In the report, say what changed, what you found that's still open, and anything worth asking the professor.
 - **Slide decks** (my request, Nov 30): find a fitting template online and build the PowerPoint from its standard components instead of designing one from scratch. Credit the template the way its license asks.
+- **Slides and script work as a pair** (my request, Nov 30): the deck and the talk must complement each other so someone who has never studied the topic can follow it. Slide titles state the point in a short sentence (assertion-evidence design), slide text stays short phrases plus the key terms, and the script explains every term on each slide in the order the slide shows it, with a hook at the start and a recap at the end (Mayer: conversational style, signaling; redundancy).
 - **Human-sounding writing** (my request, Nov 30): the PowerPoint must sound like a person wrote it, not like AI slop. Use the humanizer skill for it (`~/.claude/skills/humanizer`, from github.com/blader/humanizer, based on Wikipedia's "Signs of AI writing").
 
 ## Slide speaker notes ("do the notes thing for chapter N")

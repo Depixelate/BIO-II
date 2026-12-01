@@ -1,103 +1,113 @@
 # The video script, one entry per slide (21 slides). Used for the speaker notes and for Video Script.docx.
 # (slide title as shown, seconds, [paragraphs]). "[click]" marks when to go to the next slide.
+# Each slide's script explains every term that slide shows, in the order the slide shows it.
 
 SCRIPT = [
- ("Saving the River of Grass", 12, [
-  "Hi, I'm [your name]. For my ecology project I picked the Florida Everglades. I'll show you what it is, what's "
-  "hurting it, and what I'd do to save it. [click]"]),
+ ("Saving the River of Grass", 18, [
+  "Hi, I'm [your name]. The Florida Everglades looks like a swamp, but it's really a river, and a snake that people "
+  "kept as a pet has nearly wiped out its raccoons. I'll show you how the Everglades works, what's hurting it, and "
+  "how I'd save it. [click]"]),
  ("1. The Everglades", 3, [
-  "First, what the Everglades is and what lives there. [click]"]),
- ("Where the Everglades is", 30, [
-  "When people hear \"Everglades\" they picture a swamp, but most of it works more like a river. It starts at Lake "
-  "Okeechobee, a huge, shallow lake in south-central Florida. In the wet season the lake used to spill over, and the "
-  "water spread into a very shallow sheet, miles wide, creeping south through sawgrass to Florida Bay.",
-  "That's why it's called the River of Grass: a river with no banks, moving too slowly to see. [click]"]),
- ("Inside the Everglades", 20, [
-  "This is what it looks like. Sawgrass marsh, with cypress swamps, tree islands, and mangroves along the coast, the "
-  "wetland types from Chapter 46. It's warm all year, with a rainy summer and a dry winter. The southern end is "
-  "Everglades National Park, about 1.5 million acres. [click]"]),
- ("Abiotic factors", 30, [
-  "Abiotic means the non-living parts, and water matters most: how deep it gets and how long a spot stays flooded "
-  "decide what grows there. The ground is limestone covered by peat, which is dead sawgrass that piles up because it "
-  "rots so slowly underwater.",
-  "The water is also naturally low in phosphorus, a nutrient, and that comes back later with farming. Fires, "
-  "hurricanes and droughts are density-independent factors, because they hit a population no matter how crowded it "
-  "is. [click]"]),
- ("Plants and animals", 35, [
-  "The main plant is sawgrass, which despite its name is a sedge, with tiny teeth along the edges. There are also "
-  "cypress, mangroves and seagrass, plus wading birds, crocodiles, manatees and fish.",
-  "Two animals come straight from our textbook. The alligator is a keystone species, meaning it affects far more of "
+  "First, what it is and what lives there. [click]"]),
+ ("The Everglades is a slow, wide river", 29, [
+  "It starts at Lake Okeechobee, a huge, shallow lake in south-central Florida. In the wet season the lake used to "
+  "spill over, and the water spread into a sheet miles wide but very shallow, creeping south through sawgrass to "
+  "Florida Bay.",
+  "That's where the nickname River of Grass comes from. Think of a river with no banks, moving too slowly to see. "
+  "Keep this map in mind, because most of the damage comes from changing it. [click]"]),
+ ("Inside: mostly sawgrass marsh", 18, [
+  "Inside, it's mostly sawgrass marsh, with cypress swamps, tree islands, and mangroves along the coast, the wetland "
+  "types from Chapter 46. It's subtropical, so it's warm all year with a rainy summer and a dry winter. The southern "
+  "end is Everglades National Park, about 1.5 million acres. [click]"]),
+ ("Abiotic factors: water matters most", 34, [
+  "Abiotic means the non-living parts, and water matters most: how deep it gets and how long it floods decide what "
+  "grows where. It's warm and sunny, and the ground is limestone covered by peat, which is dead sawgrass that rots "
+  "so slowly underwater that it piles up.",
+  "The water has very little phosphorus, a nutrient, and that comes back with farming. It gets brackish, meaning "
+  "slightly salty, near the coast. And fires, hurricanes and droughts are density-independent: they hit a population "
+  "no matter how crowded it is. [click]"]),
+ ("Plants and animals: who lives here", 35, [
+  "The main plant is sawgrass, which despite its name is a sedge. Around it live wading birds, crocodiles, "
+  "manatees and fish.",
+  "Two animals come straight from our textbook. The alligator is a keystone species, meaning it shapes far more of "
   "the ecosystem than its numbers suggest. Its gator holes stay wet in the dry season, and fish and birds survive in "
-  "them. The Florida panther is a K-strategist: it needs a huge territory and has few babies, so it can't bounce back "
-  "fast. A 2017 estimate put them at only about 120 to 230. [click]"]),
- ("Microbes, protists and fungi", 25, [
-  "The tiny organisms matter a lot. The brownish, spongy mats in the water are periphyton: cyanobacteria, which are "
-  "bacteria that photosynthesize, mixed with algae called diatoms. With sawgrass, it's the base of the food web. "
-  "Other bacteria break down dead material, and one kind turns mercury into a more toxic form. Archaea in the peat "
-  "give off methane, and fungi break down leaves and wood. [click]"]),
- ("Who eats whom", 18, [
-  "Energy moves up from sawgrass and periphyton, to snails and small fish, to wading birds, then to alligators and "
-  "panthers. Only about 10 percent makes it up each step, so there are far fewer panthers than snails. [click]"]),
+  "them. The Florida panther is a K-strategist: a huge range and only a few babies, so it can't bounce back fast. A "
+  "2017 estimate put them at only about 120 to 230. [click]"]),
+ ("Microbes, protists and fungi feed the system", 32, [
+  "Periphyton is the brownish, spongy mat you see in the water. It's made of "
+  "cyanobacteria, bacteria that photosynthesize and pull nitrogen out of the air, mixed with algae like diatoms, and with sawgrass it's the base of "
+  "the food web.",
+  "Decomposer bacteria break down dead material. Sulfate-reducing bacteria turn mercury into methylmercury, a more "
+  "toxic form. Methanogens, which are archaea, give off methane in the peat. Protozoans eat bacteria, and fungi "
+  "break down leaves and wood and team up with algae as lichens. [click]"]),
+ ("Energy moves up the food web", 21, [
+  "Sawgrass and periphyton are the producers. Snails and small fish eat them, so they're primary consumers, wading "
+  "birds are secondary consumers, and alligators and panthers are the top predators. Only about 10 percent of the "
+  "energy passes up each step, so there are far fewer panthers than snails, and decomposers recycle what's left. "
+  "[click]"]),
  ("2. The damage", 3, [
   "That's the healthy version. Now, what's damaging it. [click]"]),
- ("Burmese pythons", 28, [
-  "The most famous invader is the Burmese python, a snake from Southeast Asia. Most likely, pet pythons were let go "
-  "or escaped. Some people think Hurricane Andrew in 1992 let more loose, but that's debated.",
-  "Here they have few predators, a female lays around 50 eggs at once, and they eat almost anything, so their "
-  "numbers shot up like the exponential growth curve in Chapter 44. Invasive plants like melaleuca are a problem "
-  "too. [click]"]),
- ("What the pythons did", 18, [
+ ("Burmese pythons spread fast", 24, [
+  "The most famous invader is the Burmese python, from Southeast Asia. Most likely, pet pythons were let go or "
+  "escaped.",
+  "They have few predators here, a female lays about 50 eggs at a time, and they eat almost anything, so their "
+  "numbers shot up like the exponential growth curve in Chapter 44. Invasive plants like melaleuca and Brazilian "
+  "pepper cause trouble too. [click]"]),
+ ("Mammals crashed after pythons spread", 13, [
   "Road surveys in the park found about 99 percent fewer raccoons and opossums and 88 percent fewer bobcats than in "
-  "the late 1990s. That's almost all of them. Pythons also compete with panthers and alligators for food. [click]"]),
- ("Salt water is moving in", 30, [
-  "The second problem is changing conditions. The Everglades is flat, and near the coast it's barely above sea level. "
-  "The sea has risen about 8 inches since the 1880s and could rise 1 to 4 more feet by 2100.",
+  "the late 1990s. The pythons also compete with panthers and alligators for food. "
+  "[click]"]),
+ ("Salt water is moving in", 34, [
+  "The second problem is changing conditions. The Everglades is flat, and near the coast it's barely above sea "
+  "level. The sea has risen about 8 inches since the 1880s and could rise 1 to 4 more feet by 2100.",
   "Salt water has pushed at least a kilometer inland in 50 years. It kills sawgrass roots, the peat collapses, and "
-  "mangroves like this one move in. Salt can even reach the underground water millions of people drink, and warmer "
-  "water brings algae blooms and stronger hurricanes. [click]"]),
- ("Humans and manufacturing", 40, [
-  "The biggest damage came from people. Think back to the map. Starting in the early 1900s, canals drained the marsh "
-  "for farms and cities. Now there are over 1,400 miles of canals and levees, a lot of the lake water gets sent to "
+  "mangroves like this one move in. Salt can even reach the Biscayne Aquifer, the underground water millions of "
+  "people drink. Warmer water also brings algae blooms and stronger hurricanes. [click]"]),
+ ("Humans and manufacturing did the most damage", 43, [
+  "People did the most damage, and this is where the map changed. Starting in the early 1900s, canals drained the "
+  "marsh for farms and cities. Now there are over 1,400 miles of canals and levees, a lot of the lake water goes to "
   "the ocean instead of south, and more than half of the original Everglades is gone. Habitat loss is the top cause "
   "of extinction.",
-  "Farm fertilizer adds phosphorus, so cattails take over. For manufacturing, incinerators and power plants put "
-  "mercury in the air, bacteria in the marsh make it more toxic, and it builds up the food chain into fish, birds "
-  "and panthers. That's called biomagnification. Roads also cut up the habitat. [click]"]),
+  "Farm fertilizer adds phosphorus, so cattails crowd out the sawgrass. For manufacturing, incinerators and power "
+  "plants release mercury, bacteria turn it into methylmercury, and it builds up the food chain into fish, birds and "
+  "panthers. That buildup is called biomagnification. Roads also split the habitat. [click]"]),
  ("3. My plan", 3, [
   "So how would I fix it? [click]"]),
- ("Three goals", 22, [
-  "I have three goals: get the water right, stop the invaders, and reconnect the habitat. Water comes first because "
-  "almost every problem comes back to it. I followed the restoration steps in Chapter 47: start fast, copy what "
-  "nature does, and aim for sustainable development, where the ecosystem keeps itself going. [click]"]),
- ("Goal 1: get the water right", 30, [
-  "These projects are already in the official restoration plan, called CERP, and I'd push to finish them. Store: a "
-  "reservoir south of Lake Okeechobee, due in 2029, so less water gets dumped on the coasts. Clean: built marshes "
-  "where plants pull phosphorus out of the water, which already cut it by about 80 percent. Flow: raise more of the "
-  "Tamiami Trail highway onto bridges and fill old canals, so water flows south again and pushes the salt back. [click]"]),
- ("Goals 2 and 3: invaders and habitat", 35, [
-  "For pythons, I'd keep paying hunters and add newer tools: sniffer dogs, radio-tagged scout snakes that lead "
-  "trackers to females, and eDNA tests that find snakes from DNA in the water. Over 23,000 have been removed since "
-  "2000. A pet amnesty program lets people hand over exotic pets instead of dumping them.",
-  "Insects that eat melaleuca cut its seed production by up to 90 percent. Controlled burns copy natural fires. "
-  "Panthers get wildlife crossings and connected land, and since people love panthers, they're a great flagship "
-  "species for winning support. [click]"]),
- ("Who I'd work with", 25, [
+ ("My plan has three goals", 19, [
+  "My plan has three goals: get the water right, stop the invaders, and reconnect the habitat. Water comes first "
+  "because almost every problem traces back to it. I followed the textbook's restoration steps: start fast, copy "
+  "what nature does, and aim for sustainable development, where the ecosystem keeps itself going. [click]"]),
+ ("Goal 1: get the water right", 32, [
+  "These projects are part of the official restoration plan, called CERP, and I'd push to finish them. Store: the "
+  "EAA Reservoir south of Lake Okeechobee, due in 2029, so less water gets dumped on the coasts. Clean: Stormwater "
+  "Treatment Areas, marshes built so their plants pull phosphorus out of the water. They've cut it about 80 percent. "
+  "Flow: raise the Tamiami Trail highway onto bridges and fill old canals, so water flows south again, like the map, "
+  "and pushes the salt back. [click]"]),
+ ("Goals 2 and 3: invaders and habitat", 38, [
+  "For pythons: paid hunters, sniffer dogs, scout snakes with radio tags that lead trackers to females, and eDNA "
+  "tests that find snakes from DNA in the water. Over 23,000 have been removed since 2000. Pet amnesty lets people "
+  "turn in exotic pets instead of releasing them.",
+  "Weevils and psyllids, insects that eat melaleuca, cut its seeds by up to 90 percent, which is biological control. "
+  "Controlled burns copy natural fires. Panthers get underpasses and connected land, and since people love them, "
+  "they're a great flagship species for winning support. I'd also ask people to use less lawn fertilizer. [click]"]),
+ ("Who I'd work with, and why", 25, [
   "The Army Corps of Engineers built the canals, so they build the fix. The water management district runs the "
-  "water every day. The Park Service runs the park, FWC handles Florida's wildlife, and the Fish and Wildlife Service "
+  "water day to day. The Park Service runs the park, FWC handles Florida's wildlife, and the Fish and Wildlife Service "
   "protects endangered species. USGS and USDA bring the science, the Seminole and Miccosukee Tribes have known the "
   "Everglades for generations, and nonprofits bring volunteers and money. [click]"]),
- ("Will it last?", 30, [
-  "I think it will, because once the water flows the way it used to, the wetland does most of the work itself. The "
-  "tools already work: phosphorus in the treated water is down about 80 percent.",
-  "There will be pushback. The cost went from about 8 billion dollars to about 23 billion, farm groups may fight over "
-  "land and phosphorus rules, and some homeowners worry about flooding. But the community gets safer drinking water, "
-  "fewer algae blooms on the coasts, and jobs in construction, python removal and tourism. [click]"]),
- ("Timeline", 28, [
-  "Realistically, this is a 30-plus-year job. Year one is education and more python removal. Then come controlled "
-  "burns and the insects, the reservoir in 2029, panther crossings by about year 10, and then filling canals. "
-  "Finishing everything takes 15 to 30 years, and the peat grows back slowly.",
-  "It's a long time, but millions of people depend on this water, so to me it's worth it. Thanks for listening! "
-  "[click]"]),
- ("References", 4, [
+ ("It can last, but expect pushback", 36, [
+  "I think it can last, because once the water flows naturally, the wetland does most of the work itself. And it's "
+  "already working: phosphorus is down about 80 percent, and melaleuca seeds up to 90.",
+  "Expect pushback, though. The cost went from about 8 billion dollars to about 23 billion, farm groups may fight "
+  "over land and phosphorus rules, homeowners worry about flooding, and pythons are hard to find. The community gets "
+  "safer drinking water, fewer algae blooms, and jobs in construction, python removal and tourism. The costs are "
+  "taxes and some farmland. [click]"]),
+ ("This is a 30-year job", 28, [
+  "Realistically, this is a 30-year job. Year one is education and more python removal. Then come controlled burns "
+  "and the insects, the reservoir in 2029, panther crossings by about year 10, and then filling canals and raising the Tamiami Trail. The "
+  "peat grows back slowly.",
+  "So: get the water right, stop the invaders, and reconnect the habitat. Millions of people depend on this water, "
+  "so to me it's worth it. Thanks for listening! [click]"]),
+ ("References", 3, [
   "These are the sources I used."]),
 ]
