@@ -182,11 +182,11 @@ I read the slides in PowerPoint and handwrite notes on my iPad (OneNote, exporte
 - Ecosystem: the **Florida Everglades** (my choice, Nov 30, on Claude's recommendation as the easiest to build and to present). The assignment is in `rubric.txt` and `Eco Project Brainstorming Worksheet.docx`: the worksheet, then a PowerPoint (at least 8 slides, citing 3 sources), then a 5-10 minute Canvas Studio video. AI is allowed for every part, but I record the video myself, explaining without reading the slides.
 - Files are in `Ecosystem Project/`:
   - `Eco Project Brainstorming Worksheet (filled).docx` (a copy; the original stays untouched)
-  - `Everglades Conservation Project.pptx`: 21 slides on the free SlidesCarnival template "Woodville" (CC BY), with its fonts switched from Kalam and Merriweather to Cambria and Calibri. Talking points are in the speaker notes, and the last slide credits the template.
+  - `Everglades Conservation Project.pptx`: 20 slides on the free SlidesCarnival template "Woodville" (CC BY), with its fonts switched from Kalam and Merriweather to Cambria and Calibri. Talking points are in the speaker notes (in `build/notes_final.py`, sized to about 8 minutes), and the references slide credits the template.
   - `Video Cheat Sheet.docx` (one page)
 - To rebuild, use `Ecosystem Project/build/` with a python-pptx and python-docx venv and the pptx skill's scripts:
   - `structure_from_template.py <build/template/woodville-free-presentation-template.pptx> <work dir> <pptx skill scripts dir> <struct.pptx>` copies and orders the template's own slides
-  - `fill_template_deck.py <struct.pptx> <build/img> <out.pptx>` writes the text, photos and notes
+  - `fill_template_deck.py <struct.pptx> <build/img> <out.pptx>` writes the text, photos and notes (notes from `notes_final.py`)
   - `fill_worksheet.py <original worksheet> <out.docx> <build dir>`; the answers are in `worksheet_answers.py`
   - `make_cheatsheet.py <out.docx>`
 - Photos are public-domain NPS images from Wikimedia Commons (`credits.json`).

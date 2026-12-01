@@ -1,7 +1,7 @@
 """Phase 2: fill the template slides with the Everglades content and speaker notes.
 usage: python fill_template_deck.py <struct.pptx> <img_dir> <out.pptx>
 """
-import sys, copy
+import sys, os, copy
 from pptx import Presentation
 from pptx.util import Inches, Pt, Emu
 from pptx.dml.color import RGBColor
@@ -11,7 +11,7 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 SRC, IMG, OUT = sys.argv[1:4]
 prs = Presentation(SRC)
 S = list(prs.slides)
-assert len(S) == 21, len(S)
+assert len(S) == 20, len(S)
 DARK = RGBColor(0x1C, 0x3A, 0x2B)
 
 
@@ -150,10 +150,10 @@ s = S[2]
 fill(shape(s, 117), ["A river of grass"], size=22, color=DARK)
 for r in shape(s, 117).text_frame.paragraphs[0].runs: r.font.name = "Cambria"
 fill(shape(s, 118), [
-    "Water from Lake Okeechobee used to spread south to Florida Bay as a sheet miles wide and only inches deep.",
+    "Water from Lake Okeechobee used to spread south to Florida Bay as a slow, shallow sheet many miles wide.",
     "Everglades National Park alone covers about 1.5 million acres.",
     "The climate is subtropical, with a wet season from May to November and a dry season from December to April.",
-    "Most of it is sawgrass marsh, with cypress swamps inland and mangroves at the coast (Ch 46.3)."], size=12)
+    "Much of it is sawgrass marsh, with cypress swamps inland and mangroves at the coast (Ch 46.3)."], size=12)
 for p_ in shape(s, 118).text_frame.paragraphs:
     for r in p_.runs: r.font.name = "Calibri"
 pic = [sh for sh in s.shapes if sh.shape_type == 13][0]
@@ -173,7 +173,7 @@ s = S[3]
 fill(shape(s, 200), ["Abiotic factors"])
 cells = [(201, "Water", "Shallow and slow. How long a spot stays flooded decides what grows there."),
          (202, "Climate", "Warm all year with strong sun. Most rain falls from May to November."),
-         (203, "Rock and soil", "Limestone under peat and marl. Low-oxygen mud keeps dead plants from rotting."),
+         (203, "Rock and soil", "Limestone under peat and marl. Dead plants rot slowly in the low-oxygen mud and pile up as peat."),
          (205, "Nutrients", "Very little phosphorus, and the native plants are adapted to that."),
          (206, "Salinity", "Fresh water inland, brackish at the coast, salt water in Florida Bay."),
          (207, "Disturbances", "Fire, hurricanes and drought, which hit no matter how crowded a population is (Ch 44.4).")]
@@ -197,7 +197,7 @@ headed(shape(s, 110), "Animals", "Wood storks, spoonbills and other wading birds
        "crocodiles, manatees, deer, bobcats, raccoons, fish, crayfish and insects.", size=12)
 headed(shape(s, 111), "Two from the textbook", ["The alligator is a keystone species. Its gator holes hold water "
        "through the dry season (Ch 47.4).", "The Florida panther is a K-strategist with a huge range and few young. "
-       "About 120 to 230 adults and young adults are left (2017 estimate; Ch 44.5)."], size=12)
+       "In 2017, only about 120 to 230 adults and young adults were counted (Ch 44.5)."], size=12)
 notes(s, "About 30 seconds.\n"
          "For plants, sawgrass is the main one, and it's actually a sedge. There are cypress swamps, three kinds of "
          "mangroves on the coast, tree islands, pine forests that need fire, and seagrass out in Florida Bay.\n"
@@ -337,7 +337,7 @@ fill(shape(s, 82), ["Humans and manufacturing"])
 fill(shape(s, 83), [
     "Canals and levees drained the Everglades for farms and cities. There are over 1,400 miles of them, and more "
     "than half of the original Everglades is gone. Habitat loss is the top cause of extinction (Ch 47.3).",
-    "Fertilizer from farms south of Lake Okeechobee adds phosphorus, so cattails replace sawgrass (Ch 45.3).",
+    "Fertilizer from farms south of Lake Okeechobee adds phosphorus, so cattails crowd out sawgrass (Ch 45.3).",
     "Waste incinerators and power plants put mercury in the air. In the marsh it becomes methylmercury and builds "
     "up in fish, birds and panthers (Ch 46.3).",
     "Roads split up habitat, and cars kill panthers every year."], size=13)
@@ -377,8 +377,8 @@ notes(s, "About 25 seconds.\n"
 # ---------------------------------------------------------------- 15 water actions (three columns)
 s = S[14]
 fill(shape(s, 108), ["Goal 1: get the water right"])
-headed(shape(s, 109), "Store", "Finish the EAA Reservoir south of Lake Okeechobee, due in 2029, so lake water "
-       "stops being dumped on the coasts.", size=12)
+headed(shape(s, 109), "Store", "Finish the EAA Reservoir south of Lake Okeechobee, due in 2029, so less lake water "
+       "gets dumped on the coasts.", size=12)
 headed(shape(s, 110), "Clean", "Expand the Stormwater Treatment Areas. These are built marshes whose plants pull "
        "phosphorus out of the water, and they've lowered it by about 80%.", size=12)
 headed(shape(s, 111), "Flow", "Lift more of the Tamiami Trail onto bridges and fill old canals so water spreads "
@@ -533,28 +533,19 @@ for i, p in enumerate(body.text_frame.paragraphs):
     R1, R2 = _Run(r1, p), _Run(r2, p)
     R1.text = key; R1.font.italic = True
     R2.text = full[a + len(key):]
+textbox(s, 4.35, 4.72, 5.4, 0.5, ["Credits: presentation template Woodville by SlidesCarnival (CC BY license), with "
+        "template artwork from Unsplash photographs. Everglades photographs: National Park Service (public domain), via "
+        "Wikimedia Commons."], 8, RGBColor(0x3D, 0x6E, 0x7A))
+_cr = s.shapes[-1].text_frame.paragraphs[0].runs[0]
+_cr.hyperlink.address = "https://www.slidescarnival.com/template/woodville-free-presentation-template/4398"
+_cr.font.color.rgb = RGBColor(0x3D, 0x6E, 0x7A); _cr.font.underline = False
 notes(s, "A few seconds: \"These are my sources.\"")
 
-# ---------------------------------------------------------------- 21 credits
-s = S[20]
-fill(shape(s, 279), ["Credits"])
-b = shape(s, 280)
-paras = b.text_frame._txBody.findall(qn("a:p"))
-fill(b, [(0, "Thanks to the people who made these resources free to use:"),
-         (1, "Presentation template: Woodville by SlidesCarnival (CC BY license)"),
-         (1, "Template artwork: photographs by Unsplash"),
-         (1, "Everglades photographs: National Park Service (public domain), via Wikimedia Commons")])
-# keep the SlidesCarnival link on the template line only
-for i, p in enumerate(b.text_frame.paragraphs):
-    for r in p.runs:
-        h = r._r.find(qn("a:rPr"))
-        if h is not None:
-            for hl in h.findall(qn("a:hlinkClick")):
-                h.remove(hl)
-b.text_frame.paragraphs[1].runs[0].hyperlink.address = "https://www.slidescarnival.com/"
-for i, p_ in enumerate(b.text_frame.paragraphs):
-    for r in p_.runs: r.font.size = Pt(15 if i == 0 else 13)
-notes(s, "Skip this slide in the video.")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from notes_final import NOTES
+assert len(NOTES) == len(S)
+for sl_, (t_, body_) in zip(S, NOTES):
+    notes(sl_, t_ + "\n" + body_)
 
 prs.core_properties.title = "Saving the River of Grass: Florida Everglades Conservation Plan"
 prs.core_properties.author = ""

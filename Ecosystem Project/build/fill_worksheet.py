@@ -41,7 +41,8 @@ for p, items in zip(ph, ANSWERS):
     for lead, text in items:
         np_ = OxmlElement('w:p')
         np_.append(copy.deepcopy(ppr))
-        np_.append(run(lead, True))
+        if lead:
+            np_.append(run(lead, True))
         if text:
             np_.append(run(text, False))
         p.addprevious(np_)
