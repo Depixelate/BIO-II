@@ -22,32 +22,34 @@ def para(runs, size=11, after=2, before=0):
     return p
 
 h = para([("Video Cheat Sheet: Saving the River of Grass", True)], size=16, after=2)
-para([("Target: ", True), ("7-8 minutes (allowed 5-10). Explain it like you're talking to a friend; glance at the slide, "
-       "don't read it. The speaker notes have extra detail; hit the main idea of each slide.", False)],
-     after=4)
+para([("Target: ", True), ("7 to 8 minutes (allowed 5 to 10). Explain it like you're talking to a friend and glance at the "
+       "slides instead of reading them. Click straight past slides 2, 8, 13 and 21. The speaker notes have extra detail; "
+       "this sheet is the outline, and every number you need is in the table.", False)], after=4)
 para([("The story in 3 sentences", True)], size=12, after=1)
-para([("1) The Everglades is a slow, shallow \"River of Grass\" that flowed from Lake Okeechobee to Florida Bay, "
-       "full of life from periphyton microbes to panthers. 2) People drained it with canals, polluted it with phosphorus and "
-       "mercury, let in pythons, and now rising seas push salt water in. 3) My plan: get the water right, stop the invaders "
-       "and reconnect habitat over 30+ years, with agency partners.", False)],
+para([("1) The Everglades is a shallow, slow-moving \"River of Grass\" that once flowed from Lake Okeechobee to Florida "
+       "Bay, and it's full of life, from microbes in the periphyton to panthers. 2) People drained it with canals and polluted "
+       "it with phosphorus and mercury, pythons got loose, and now rising seas push salt water in. 3) My plan is to get the "
+       "water right, stop the invaders and reconnect habitat over 30+ years, working with the agencies that run it.", False)],
      after=5)
 
 rows = [
-    ("1", "Title", "Hi, name, my ecosystem, preview: what it is, what's hurting it, my plan", "0:10"),
-    ("2", "At a glance", "Kissimmee, then Lake O, then sheet flow to Florida Bay; 1.5M acres; wet/dry seasons; wetland (46.3)", "0:30"),
-    ("3", "Abiotic", "Water and hydroperiod; very low phosphorus; peat over limestone; salt gradient; fire and hurricanes are density-independent (44.4)", "0:30"),
-    ("4", "Plants & animals", "Sawgrass, cypress, mangroves; alligator = keystone (gator holes); panther = K-strategist (44.5)", "0:35"),
-    ("5", "Microbes etc.", "Periphyton = base of the food web; methanogens in peat; bacteria make methylmercury; fungi decompose and form lichens; trophic levels (45.3)", "0:35"),
-    ("6", "Invasive species", "Python: pets, few predators, ~50 eggs, fast growth (44.3); 99% / 99% / 88% mammal drops; competes with panthers and gators", "0:35"),
-    ("7", "Climate & temp.", "Sea +8 in, 1-4 ft by 2100 (45.4); salt 1+ km inland, peat collapses, mangroves move in; aquifer; 2015 seagrass die-off; storms", "0:35"),
-    ("8", "Humans", "1,400+ mi of canals, over half lost (habitat loss = #1, 47.3); farm P brings cattails; factory mercury biomagnifies; roads kill panthers", "0:40"),
-    ("9", "My plan", "3 goals: water, invaders, habitat; 3 principles: start fast, copy nature, sustainable development (47.4)", "0:25"),
-    ("10", "Action 1: water", "Store (EAA Reservoir, 2029), clean (STAs, ~80% less P), flow (bridges, fill canals). Why: pushes back salt", "0:35"),
-    ("11", "Action 2", "Python hunters, dogs, scout snakes, eDNA (23,000+ removed); pet amnesty; biocontrol (seeds down 90%); burns; crossings; panther as flagship", "0:40"),
-    ("12", "Partners", "Army Corps, water district, NPS, FWC, USFWS, USGS/USDA, tribes, nonprofits: say WHY for each", "0:30"),
-    ("13", "Will it last?", "Sustainable because it restores natural processes; pushback: $8B to $23B, farms, flood worries, pythons, sea level; community: water, jobs, tourism", "0:40"),
-    ("14", "Timeline", "0-1, 1-5, 5-15, 15-30+ years; closing line, then \"Thank you\"", "0:35"),
-    ("15", "References", "\"These are my sources\"", "0:05"),
+    ("1", "Title", "Hi, your name, the Everglades; what it is, what's hurting it, my plan", "0:10"),
+    ("3", "River of grass", "Lake O spread south as a slow sheet; 1.5M acres; wet May to Nov, dry Dec to Apr; wetland types (46.3)", "0:30"),
+    ("4", "Abiotic", "Water depth and flooding time; very little phosphorus; peat over limestone; fresh to salty; fire and hurricanes are density-independent (44.4)", "0:30"),
+    ("5", "Plants, animals", "Sawgrass is a sedge; alligator is keystone (gator holes, 47.4); panther is a K-strategist, 120 to 230 left (44.5)", "0:30"),
+    ("6", "Microbes etc.", "Periphyton (cyanobacteria and diatoms) feeds everything; sulfate bacteria make methylmercury; methanogens in peat; fungi decompose", "0:30"),
+    ("7", "Who eats whom", "Energy moves up the trophic levels and only about 10% passes on (45.3)", "0:20"),
+    ("9", "Pythons", "Likely released pets; few predators, about 50 eggs, eats anything, so fast growth (44.3); invasive plants too", "0:30"),
+    ("10", "Python numbers", "99% fewer raccoons and opossums, 88% fewer bobcats since 1997; they compete with panthers and gators", "0:20"),
+    ("11", "Salt water", "Sea up 8 in, 1 to 4 ft more by 2100 (45.4); salt 1+ km inland, peat collapses, mangroves move in; aquifer; 2015 die-off", "0:35"),
+    ("12", "Humans", "1,400+ miles of canals, over half gone (47.3); farm phosphorus brings cattails (45.3); factory mercury biomagnifies (46.3); roads", "0:40"),
+    ("14", "Three goals", "Water, invaders, habitat; textbook principles: start fast, copy nature, sustainable development (47.4)", "0:25"),
+    ("15", "Goal 1", "Store (EAA Reservoir, 2029), clean (treatment marshes, about 80% less phosphorus), flow (bridges, fill canals)", "0:35"),
+    ("16", "Goals 2 and 3", "Hunters, dogs, scout snakes, eDNA (23,000+ removed); pet amnesty; insects cut melaleuca seeds 90%; burns; crossings", "0:40"),
+    ("17", "Partners", "Say who and why for each one", "0:30"),
+    ("18", "Will it last?", "The wetland does the work once water flows (47.4); pushback: $8B to $23B, farms, flooding; payoff: water, jobs, tourism", "0:35"),
+    ("19", "Timeline", "Year 1, years 1 to 3, 2029, 5 to 10, 10 to 15, 15 to 30+; then \"Thank you\"", "0:30"),
+    ("20", "References", "\"These are my sources\"", "0:05"),
 ]
 t = d.add_table(rows=1, cols=4); t.style = "Table Grid"
 widths = [Inches(0.35), Inches(1.25), Inches(4.85), Inches(0.55)]
@@ -64,18 +66,12 @@ for row in rows:
 t.autofit = False
 for i, col in enumerate(t.columns):
     col.width = widths[i]
-para([("Total: about 7:40", True)], size=10.5, after=5, before=2).alignment = WD_ALIGN_PARAGRAPH.RIGHT
-
-para([("Numbers worth remembering (rounded is fine)", True)], size=12, after=1)
-para([("1.5 million acres · 2 seasons (wet May-Nov, dry Dec-Apr) · ~120-230 panthers left · ~50 python eggs per clutch · "
-       "99% fewer raccoons and opossums, 88% fewer bobcats · sea +8 in since the 1880s, 1-4 ft more by 2100 · 1,400+ miles of "
-       "canals, over half the Everglades lost · STAs cut phosphorus ~80% · 23,000+ pythons removed since 2000 · "
-       "cost $8B (2000) to $23B · 30+ years", False)], after=5)
+para([("Total: about 8 minutes", True)], size=10.5, after=5, before=2).alignment = WD_ALIGN_PARAGRAPH.RIGHT
 
 para([("Before you record", True)], size=12, after=1)
 for item in ["Replace [Your Name] on slide 1, and check the real due date in Canvas.",
              "Practice twice with a timer, then record with the slideshow full-screen and the notes and this sheet closed.",
-             "Upload BOTH the PowerPoint (it cites 8 sources on slide 15) and the video."]:
+             "Upload both the PowerPoint (it cites 8 sources on slide 20) and the video."]:
     p = d.add_paragraph(style="List Bullet"); p.paragraph_format.space_after = Pt(0)
     r = p.add_run(item); r.font.size = Pt(11)
 d.core_properties.author = ""

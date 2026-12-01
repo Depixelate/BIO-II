@@ -77,6 +77,8 @@ The full how-to (workflow for a new chapter, data fields, figure rules, verifica
 - If something I ask for is impractical or much harder than it looks, say so and suggest the alternative rather than half-doing it (as with page-based index codes, Oct 29).
 - Equal quality across chapters and a final deep review before reporting apply to everything you make for me (printed notes, speaker notes, study guides), not just the printed notes (Nov 4).
 - In the report, say what changed, what you found that's still open, and anything worth asking the professor.
+- **Slide decks** (my choice, Nov 30): start from a fitting free template found online, such as one from SlidesCarnival, and build with the template's own slides and components instead of designing one from scratch. Credit the template the way its license asks. If the template needs fonts that Office doesn't have, switch them to Office fonts.
+- **Writing that doesn't sound like AI** (my choice, Nov 30): write anything I hand in or present (slides, speaker notes, worksheets) by the humanizer skill (`~/.claude/skills/humanizer`, from github.com/blader/humanizer, based on Wikipedia's "Signs of AI writing"). That means no "not X but Y" contrasts, dramatic one-line closers, forced groups of three, dashes, stock AI words or bold labels on every item.
 
 ## Slide speaker notes ("do the notes thing for chapter N")
 
@@ -180,10 +182,11 @@ I read the slides in PowerPoint and handwrite notes on my iPad (OneNote, exporte
 - Ecosystem: the **Florida Everglades** (my choice, Nov 30, on Claude's recommendation as the easiest to build and to present). The assignment is in `rubric.txt` and `Eco Project Brainstorming Worksheet.docx`: the worksheet, then a PowerPoint (at least 8 slides, citing 3 sources), then a 5-10 minute Canvas Studio video. AI is allowed for every part, but I record the video myself, explaining without reading the slides.
 - Files are in `Ecosystem Project/`:
   - `Eco Project Brainstorming Worksheet (filled).docx` (a copy; the original stays untouched)
-  - `Everglades Conservation Project.pptx` (talking points in the speaker notes)
+  - `Everglades Conservation Project.pptx`: 21 slides on the free SlidesCarnival template "Woodville" (CC BY), with its fonts switched from Kalam and Merriweather to Cambria and Calibri. Talking points are in the speaker notes, and the last slide credits the template.
   - `Video Cheat Sheet.docx` (one page)
-- To rebuild, use `Ecosystem Project/build/` with a python-pptx and python-docx venv:
-  - `build_deck.py <build/img> <out.pptx>`
+- To rebuild, use `Ecosystem Project/build/` with a python-pptx and python-docx venv and the pptx skill's scripts:
+  - `structure_from_template.py <build/template/woodville-free-presentation-template.pptx> <work dir> <pptx skill scripts dir> <struct.pptx>` copies and orders the template's own slides
+  - `fill_template_deck.py <struct.pptx> <build/img> <out.pptx>` writes the text, photos and notes
   - `fill_worksheet.py <original worksheet> <out.docx> <build dir>`; the answers are in `worksheet_answers.py`
   - `make_cheatsheet.py <out.docx>`
-- Photos are public-domain NPS and USFWS images from Wikimedia Commons (`credits.json`).
+- Photos are public-domain NPS images from Wikimedia Commons (`credits.json`).

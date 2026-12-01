@@ -1,45 +1,10 @@
 {
- "sawgrass": {
-  "title": "Sawgrass Prairie NPS Photo G Gardner (42295786392).jpg",
-  "license": "Public domain",
-  "artist": "evergladesnps",
-  "page": "https://commons.wikimedia.org/wiki/File:Sawgrass_Prairie_NPS_Photo_G_Gardner_(42295786392).jpg",
-  "file": "img/sawgrass.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "mangrove_rog": {
   "title": "Mangroves in river of grass, NPSphoto, G.Gardner (9100073589).jpg",
   "license": "Public domain",
   "artist": "Everglades NPS from Homestead, Florida, United States",
   "page": "https://commons.wikimedia.org/wiki/File:Mangroves_in_river_of_grass,_NPSphoto,_G.Gardner_(9100073589).jpg",
   "file": "img/mangrove_rog.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "gator": {
-  "title": "American Alligator, NPSPhoto, R. Cammauf (9101427560).jpg",
-  "license": "Public domain",
-  "artist": "Everglades NPS from Homestead, Florida, United States",
-  "page": "https://commons.wikimedia.org/wiki/File:American_Alligator,_NPSPhoto,_R._Cammauf_(9101427560).jpg",
-  "file": "img/gator.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "panther": {
-  "title": "Adult Male Florida Panther in Florida Panther National Wildlife Refuge (26972040445).jpg",
-  "license": "Public domain",
-  "artist": "USFWS/Southeast",
-  "page": "https://commons.wikimedia.org/wiki/File:Adult_Male_Florida_Panther_in_Florida_Panther_National_Wildlife_Refuge_(26972040445).jpg",
-  "file": "img/panther.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
- },
- "storks": {
-  "title": "Wood Storks, NPSPhoto (9101505148).jpg",
-  "license": "Public domain",
-  "artist": "evergladesnps",
-  "page": "https://commons.wikimedia.org/wiki/File:Wood_Storks,_NPSPhoto_(9101505148).jpg",
-  "file": "img/storks.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
- "periphyton": {
-  "title": "Periphyton, NPSPhoto, R. Cammauf (9101394590).jpg",
-  "license": "Public domain",
-  "artist": "Everglades NPS from Homestead, Florida, United States",
-  "page": "https://commons.wikimedia.org/wiki/File:Periphyton,_NPSPhoto,_R._Cammauf_(9101394590).jpg",
-  "file": "img/periphyton.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "python": {
   "title": "Burmese Python, NPSPhoto, Rodney Cammauf (8721514008).jpg",
@@ -55,11 +20,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Encroaching_Mangrove,_NPSphoto,_G.Gardner_(9101086129).jpg",
   "file": "img/encroach.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "bridge": {
-  "title": "Tamiami Bridge Construction (5), NPSPhoto, 2011 (9250164284).jpg",
-  "license": "Public domain",
-  "artist": "evergladesnps",
-  "page": "https://commons.wikimedia.org/wiki/File:Tamiami_Bridge_Construction_(5),_NPSPhoto,_2011_(9250164284).jpg",
-  "file": "img/bridge.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ "template": {
+  "title": "Woodville (SlidesCarnival)",
+  "license": "Creative Commons Attribution (CC BY)",
+  "page": "https://www.slidescarnival.com/template/woodville-free-presentation-template/4398",
+  "file": "template/woodville-free-presentation-template.pptx"
  }
 }
