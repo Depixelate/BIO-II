@@ -10,8 +10,10 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 
 SRC, IMG, OUT = sys.argv[1:4]
 prs = Presentation(SRC)
-S = list(prs.slides)
-assert len(S) == 20, len(S)
+ALL = list(prs.slides)
+assert len(ALL) == 21, len(ALL)
+MAP = ALL[2]                      # the new "where it is" slide, built from the template's process slide
+S = ALL[:2] + ALL[3:]             # the other 20 slides, in the order the code below expects
 DARK = RGBColor(0x1C, 0x3A, 0x2B)
 
 
@@ -147,13 +149,12 @@ notes(s, "A second or two. Just move on.")
 
 # ---------------------------------------------------------------- 3 at a glance (photo + text)
 s = S[2]
-fill(shape(s, 117), ["A river of grass"], size=22, color=DARK)
+fill(shape(s, 117), ["Inside the Everglades"], size=22, color=DARK)
 for r in shape(s, 117).text_frame.paragraphs[0].runs: r.font.name = "Cambria"
 fill(shape(s, 118), [
-    "Water from Lake Okeechobee used to spread south to Florida Bay as a slow, shallow sheet many miles wide.",
-    "Everglades National Park alone covers about 1.5 million acres.",
-    "The climate is subtropical, with a wet season from May to November and a dry season from December to April.",
-    "Much of it is sawgrass marsh, with cypress swamps inland and mangroves at the coast (Ch 46.3)."], size=12)
+    "Much of it is sawgrass marsh, with cypress swamps, tree islands, and mangroves where the fresh water reaches the sea (Ch 46.3).",
+    "The climate is subtropical: warm all year, with a wet season from May to November and a dry season from December to April.",
+    "Everglades National Park protects about 1.5 million acres at the southern end, the largest subtropical wilderness in the U.S."], size=12)
 for p_ in shape(s, 118).text_frame.paragraphs:
     for r in p_.runs: r.font.name = "Calibri"
 pic = [sh for sh in s.shapes if sh.shape_type == 13][0]
@@ -541,11 +542,33 @@ _cr.hyperlink.address = "https://www.slidescarnival.com/template/woodville-free-
 _cr.font.color.rgb = RGBColor(0x3D, 0x6E, 0x7A); _cr.font.underline = False
 notes(s, "A few seconds: \"These are my sources.\"")
 
+# ---------------------------------------------------------------- 3 (new) where the Everglades is
+s = MAP
+fill(shape(s, 189), ["Where the Everglades is"])
+textbox(s, 4.5, 1.12, 5.0, 0.45, "A huge, shallow wetland at the southern tip of Florida. The water moves slowly "
+        "south, from the lake to the sea.", 10.5, RGBColor(0x5B, 0x6A, 0x62))
+stops = [(191, "Lake Okeechobee", "where the water starts"),
+         (192, "The River of Grass", "a sheet of water, miles wide, moving through sawgrass"),
+         (193, "Florida Bay", "where the fresh water meets the sea")]
+ys = [1.65, 2.98, 4.31]
+for (num, head, sub), y in zip(stops, ys):
+    bx = shape(s, num)
+    bx.top, bx.height = Inches(y), Inches(0.78)
+    fill(bx, [(0, head), (0, sub)], color=RGBColor(0x3D, 0x6E, 0x7A))
+    ps = bx.text_frame.paragraphs
+    for r in ps[0].runs: r.font.size = Pt(17)
+    for r in ps[1].runs: r.font.size = Pt(10.5)
+for num, y in [(194, 1.65 + 0.78), (195, 2.98 + 0.78)]:
+    ln = shape(s, num)
+    ln.top, ln.height = Inches(y), Inches(0.55)
+    textbox(s, 6.7, y + 0.15, 1.6, 0.28, "flows south", 9, RGBColor(0x5B, 0x6A, 0x62))
+
+# ---------------------------------------------------------------- speaker notes = the video script
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from notes_final import NOTES
-assert len(NOTES) == len(S)
-for sl_, (t_, body_) in zip(S, NOTES):
-    notes(sl_, t_ + "\n" + body_)
+from script_final import SCRIPT
+assert len(SCRIPT) == len(ALL)
+for sl_, (title_, sec_, paras_) in zip(ALL, SCRIPT):
+    notes(sl_, f"About {sec_} seconds.\n" + "\n".join(paras_))
 
 prs.core_properties.title = "Saving the River of Grass: Florida Everglades Conservation Plan"
 prs.core_properties.author = ""
