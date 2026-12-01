@@ -137,7 +137,7 @@ def notes(slide, text):
 s = S[0]
 fill(shape(s, 49), ["Saving the River of Grass"])
 textbox(s, 4.71, 3.95, 4.7, 1.0, ["An ecosystem conservation plan for the Florida Everglades",
-                                  "[Your Name], BSC2011C General Biology II, Fall 2026"], 13, RGBColor(0x3D, 0x6E, 0x7A))
+                                  "Sukessh Velusamy, BSC2011C General Biology II, Fall 2026"], 13, RGBColor(0x3D, 0x6E, 0x7A))
 notes(s, "About 10 seconds.\n"
          "Say hi and give your name. My ecosystem is the Florida Everglades, at the southern tip of Florida. "
          "I'll go over what it's made of, what's damaging it, and how I would restore it.")
