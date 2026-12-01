@@ -36,8 +36,8 @@ add(p, "Read it out loud two or three times before recording so it sounds like y
        "Sound interested: energy matters more than speed. Glance at the camera when a new slide comes up, and pause "
        "for a breath at each [click].", 12, color=GRAY)
 skip = sum(len(t.split()) for _, t in SKIP_IF_LONG)
-p = para(after=2)
-add(p, f"Running long? If a practice run, with its pauses, goes past about 9 and a half minutes, these sentences are the safest to drop "
+p = para(after=2) if SKIP_IF_LONG else None
+if p: add(p, f"Running long? If a practice run, with its pauses, goes past about 9 and a half minutes, these sentences are the safest to drop "
        f"(about {skip} words, {round(skip * 60 / WPM)} seconds); the slides still show each point:", 12, color=GRAY)
 for n, t in SKIP_IF_LONG:
     p = para(after=0)

@@ -16,7 +16,10 @@ Listeners can't reread, so the script follows broadcast and public-speaking guid
 ## Tell it as a story
 - Dahlstrom (2014, *PNAS*): stories are easier for non-experts to follow, and more engaging, than lists of facts.
 - Olson's ABT ("And, But, Therefore") is the spine: the river AND the life it feeds, BUT people drained it and let invaders in, THEREFORE the three-goal plan. Each damage slide gives a cause, then its effect.
-- Open with a surprise (a "swamp" that's a river, a pet snake that nearly wiped out raccoons), and close by calling back to it.
+- The opening is one line of thought (my request, Nov 30). Every sentence follows from the one before: the misconception ("looks like a swamp, but it's really a river"), then what's happening to that river, then what the talk covers. Don't add a teaser fact that doesn't follow, like the old raccoon line.
+- Raise the common misconception first. Muller's research behind Veritasium found that videos that only present the correct explanation taught less than videos that address what viewers wrongly believe.
+- Hook within the first 15 seconds or so, and skip throat-clearing like "In this video we'll dive into". The hook has to match what the talk delivers (practitioner guidance on explainer videos).
+- Close by returning to the opening image: the River of Grass flowing south again.
 
 ## Make people curious
 - Ask a real question before the answer ("How do you find a camouflaged snake in a huge swamp?"). This is Loewenstein's information-gap theory, and Willingham's advice to spend time on the question.
@@ -29,12 +32,14 @@ Listeners can't reread, so the script follows broadcast and public-speaking guid
 - Don't add a claim the slide or a checked source doesn't support. Don't add absolute words.
 
 ## Length
-- The limit is 5 to 10 minutes. Keep the script at about 1,400 words or less, so a slower 145 wpm take with a breath at each click still finishes under 10 minutes. Every definition costs words, so pay for new ones with cuts. Seconds per slide come from the word count at 155 wpm (`WPM` in `script_final.py`). Note that `say -r 155` actually speaks faster than 155 wpm, so don't time with it.
-- `SKIP_IF_LONG` lists sentences that are safe to drop if a practice run goes long. `Video Script.docx` prints them.
+- Clarity comes before the 5 to 10 minute limit (my choice, Nov 30). Keep every explanation a first-time listener needs, and cut only words that don't help understanding (Mayer's coherence principle: extra material hurts learning).
+- The current script is about 2,080 words, roughly 13 minutes at 155 wpm. Seconds per slide come from the word count at 155 wpm (`WPM` in `script_final.py`). `say -r 155` actually speaks faster than 155 wpm, so don't time with it.
+- `SKIP_IF_LONG` is optional and currently empty. `Video Script.docx` prints the list only when it has entries.
 
 ## Humanizer (`~/.claude/skills/humanizer`)
 - Avoid not-X-but-Y (except "looks like a swamp, but it's really a river", which corrects a real belief), one-line closers, forced triads (the three goals are real), stock AI words, and decorative bold.
 
-## Rebuilding
+## Delivering and rebuilding
+- Give the final script as an Apple Note, so it can be read on an iPhone (my choice, Nov 30). Don't update the PowerPoint for script changes unless asked.
 - If the deck was edited in PowerPoint after the last build, use `update_deck_notes.py <deck> <out>`, which rewrites only the notes, instead of a full template rebuild.
-- Rebuild `Video Script.docx` (`make_script_doc.py`) and `Video Cheat Sheet.docx` (`make_cheatsheet.py`, whose "say this" rows are written by hand) at the same time.
+- Rebuild `Video Script.docx` (`make_script_doc.py`) and `Video Cheat Sheet.docx` (`make_cheatsheet.py`, whose "say this" rows are written by hand) only when asked.
