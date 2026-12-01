@@ -197,7 +197,7 @@ headed(shape(s, 110), "Animals", "Wood storks, spoonbills and other wading birds
        "crocodiles, manatees, deer, bobcats, raccoons, fish, crayfish and insects.", size=12)
 headed(shape(s, 111), "Two from the textbook", ["The alligator is a keystone species. Its gator holes hold water "
        "through the dry season (Ch 47.4).", "The Florida panther is a K-strategist with a huge range and few young. "
-       "About 120 to 230 are left (Ch 44.5)."], size=12)
+       "About 120 to 230 adults and young adults are left (2017 estimate; Ch 44.5)."], size=12)
 notes(s, "About 30 seconds.\n"
          "For plants, sawgrass is the main one, and it's actually a sedge. There are cypress swamps, three kinds of "
          "mangroves on the coast, tree islands, pine forests that need fire, and seagrass out in Florida Bay.\n"
@@ -206,7 +206,7 @@ notes(s, "About 30 seconds.\n"
          "Two animals tie straight into the textbook. The alligator is a keystone species: in the dry season it digs "
          "gator holes that hold water, and fish, turtles and birds survive in them. The Florida panther is the "
          "book's example of a K-strategist. It needs a huge range and has few young, so it can't recover quickly, "
-         "and only about 120 to 230 are left.")
+         "and a 2017 estimate counted only about 120 to 230 adults and young adults.")
 
 # ---------------------------------------------------------------- 6 microbes (two columns)
 s = S[5]
@@ -542,7 +542,8 @@ b = shape(s, 280)
 paras = b.text_frame._txBody.findall(qn("a:p"))
 fill(b, [(0, "Thanks to the people who made these resources free to use:"),
          (1, "Presentation template: Woodville by SlidesCarnival (CC BY license)"),
-         (1, "Photographs: National Park Service and U.S. Fish and Wildlife Service (public domain), via Wikimedia Commons")])
+         (1, "Template artwork: photographs by Unsplash"),
+         (1, "Everglades photographs: National Park Service (public domain), via Wikimedia Commons")])
 # keep the SlidesCarnival link on the template line only
 for i, p in enumerate(b.text_frame.paragraphs):
     for r in p.runs:

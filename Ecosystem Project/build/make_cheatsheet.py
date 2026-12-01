@@ -36,7 +36,7 @@ rows = [
     ("1", "Title", "Hi, your name, the Everglades; what it is, what's hurting it, my plan", "0:10"),
     ("3", "River of grass", "Lake O spread south as a slow sheet; 1.5M acres; wet May to Nov, dry Dec to Apr; wetland types (46.3)", "0:30"),
     ("4", "Abiotic", "Water depth and flooding time; very little phosphorus; peat over limestone; fresh to salty; fire and hurricanes are density-independent (44.4)", "0:30"),
-    ("5", "Plants, animals", "Sawgrass is a sedge; alligator is keystone (gator holes, 47.4); panther is a K-strategist, 120 to 230 left (44.5)", "0:30"),
+    ("5", "Plants, animals", "Sawgrass is a sedge; alligator is keystone (gator holes, 47.4); panther is a K-strategist, 120 to 230 left in 2017 (44.5)", "0:30"),
     ("6", "Microbes etc.", "Periphyton (cyanobacteria and diatoms) feeds everything; sulfate bacteria make methylmercury; methanogens in peat; fungi decompose", "0:30"),
     ("7", "Who eats whom", "Energy moves up the trophic levels and only about 10% passes on (45.3)", "0:20"),
     ("9", "Pythons", "Likely released pets; few predators, about 50 eggs, eats anything, so fast growth (44.3); invasive plants too", "0:30"),

@@ -77,8 +77,8 @@ The full how-to (workflow for a new chapter, data fields, figure rules, verifica
 - If something I ask for is impractical or much harder than it looks, say so and suggest the alternative rather than half-doing it (as with page-based index codes, Oct 29).
 - Equal quality across chapters and a final deep review before reporting apply to everything you make for me (printed notes, speaker notes, study guides), not just the printed notes (Nov 4).
 - In the report, say what changed, what you found that's still open, and anything worth asking the professor.
-- **Slide decks** (my choice, Nov 30): start from a fitting free template found online, such as one from SlidesCarnival, and build with the template's own slides and components instead of designing one from scratch. Credit the template the way its license asks. If the template needs fonts that Office doesn't have, switch them to Office fonts.
-- **Writing that doesn't sound like AI** (my choice, Nov 30): write anything I hand in or present (slides, speaker notes, worksheets) by the humanizer skill (`~/.claude/skills/humanizer`, from github.com/blader/humanizer, based on Wikipedia's "Signs of AI writing"). That means no "not X but Y" contrasts, dramatic one-line closers, forced groups of three, dashes, stock AI words or bold labels on every item.
+- **Slide decks** (my request, Nov 30): find a fitting template online and build the PowerPoint from its standard components instead of designing one from scratch. Credit the template the way its license asks.
+- **Human-sounding writing** (my request, Nov 30): the PowerPoint must sound like a person wrote it, not like AI slop. Use the humanizer skill for it (`~/.claude/skills/humanizer`, from github.com/blader/humanizer, based on Wikipedia's "Signs of AI writing").
 
 ## Slide speaker notes ("do the notes thing for chapter N")
 
