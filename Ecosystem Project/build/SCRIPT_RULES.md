@@ -34,7 +34,7 @@ Listeners can't reread, so the script follows broadcast and public-speaking guid
 ## Length
 - Clarity comes before the 5 to 10 minute limit (my choice, Nov 30). Keep every explanation a first-time listener needs, and cut only words that don't help understanding (Mayer's coherence principle: extra material hurts learning).
 - The current script is about 2,080 words, roughly 13 minutes at 155 wpm. Seconds per slide come from the word count at 155 wpm (`WPM` in `script_final.py`). `say -r 155` actually speaks faster than 155 wpm, so don't time with it.
-- `SKIP_IF_LONG` is optional and currently empty. `Video Script.docx` prints the list only when it has entries.
+- `SKIP_IF_LONG` lists the sentences marked [SKIP: ...] in the Apple Note (my request, Nov 30). Dropping all of them brings the script to about 10 minutes, and every slide still makes sense without them.
 
 ## Humanizer (`~/.claude/skills/humanizer`)
 - Avoid not-X-but-Y (except "looks like a swamp, but it's really a river", which corrects a real belief), one-line closers, forced triads (the three goals are real), stock AI words, and decorative bold.

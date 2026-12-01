@@ -167,8 +167,50 @@ _SCRIPT = [
   "These are my sources, plus credits for the slide template and photos."]),
 ]
 
-# Optional: (slide number, exact sentence) that can be dropped if a take runs long. Empty: clarity first.
-SKIP_IF_LONG = []
+# Sentences marked "skip if long" in the Apple Note: (slide number, exact sentence). Dropping all of them
+# brings the script to about 10 minutes.
+SKIP_IF_LONG = [
+ (3, "Keep this flow in mind, because a lot of the damage comes from blocking it."),
+ (4, "The southern end is Everglades National Park, 1.5 million acres."),
+ (4, "That's bigger than Rhode Island."),
+ (6, "There are also pine rocklands, which are pine forests growing on bare limestone."),
+ (6, "The animals include wading birds, snail kites, which are hawks that eat snails, crocodiles, manatees and bobcats."),
+ (6, "In 2017 there were only about 120 to 230 left."),
+ (6, "Now the living parts."),
+ (7, "In the peat, methanogens give off methane."),
+ (7, "They're archaea, microbes that look like bacteria but belong to a separate group of life."),
+ (7, "Protozoans, another kind of protist, eat bacteria."),
+ (8, "So how does energy move through all this?"),
+ (10, "The warm, wet Everglades is a lot like its home, and little held it back."),
+ (11, "Opossums were down 99 percent too, and bobcats 88 percent."),
+ (12, "Brazilian pepper is a shrub that takes over disturbed land."),
+ (12, "Old World climbing fern smothers tree islands, and it works like a ladder for fire, carrying the flames up into the treetops."),
+ (13, "That's about ten football fields."),
+ (13, "The salt can even reach the Biscayne Aquifer, the underground water that millions of people in South Florida drink."),
+ (13, "In a drought, heat can dry the peat until fires burn the soil itself."),
+ (14, "Remember the water flowing south on the map?"),
+ (14, "This is where that changed."),
+ (17, "Getting the water right builds on CERP, the Comprehensive Everglades Restoration Plan, the official state and federal plan."),
+ (17, "It takes three steps."),
+ (18, "Scientists also use eDNA, short for environmental DNA."),
+ (18, "Snakes leave traces of DNA in the water, so a water test shows where they are."),
+ (18, "One is a weevil, a small beetle."),
+ (18, "The other is a psyllid, a tiny sap-sucking bug."),
+ (19, "Controlled burns are planned fires that copy natural lightning fires, and they keep woody invaders down."),
+ (19, "I'd also ask people to use less lawn fertilizer, since that's more phosphorus in the water."),
+ (19, "I'd also protect land that links their habitats, so panthers can travel and find mates."),
+ (20, "The South Florida Water Management District runs the water and the treatment marshes, and even pays python hunters."),
+ (20, "The Park Service runs the park and its fires, FWC runs the python and panther programs, and the Fish and Wildlife Service protects endangered species."),
+ (20, "Scientists at the U.S. Geological Survey and the Department of Agriculture do research and supply the insects."),
+ (20, "The Seminole and Miccosukee Tribes know this land, and nonprofits and universities add science and money."),
+ (21, "It's already working, too: phosphorus is down about 80 percent, and melaleuca seeds up to 90."),
+ (21, "Farm groups may fight over land, and homeowners worry about flooding."),
+ (21, "Plants filter out phosphorus, peat builds back up, and fresh water holds back the salt."),
+ (22, "Education, python removal and the pet amnesty can start right away, with burns, insect releases and eDNA checks in the first few years."),
+ (22, "The reservoir comes in 2029."),
+ (22, "By year ten come panther crossings and the first corridor, a strip of land that links two habitats."),
+ (22, "After that, the canals, the Tamiami Trail, and the rest of CERP, while the peat and tree islands grow back."),
+]
 
 
 def _words(paras):
