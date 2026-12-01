@@ -11,9 +11,10 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 SRC, IMG, OUT = sys.argv[1:4]
 prs = Presentation(SRC)
 ALL = list(prs.slides)
-assert len(ALL) == 21, len(ALL)
-MAP = ALL[2]                      # the new "where it is" slide, built from the template's process slide
-S = ALL[:2] + ALL[3:]             # the other 20 slides, in the order the code below expects
+assert len(ALL) == 23, len(ALL)
+MAP = ALL[2]                      # "where it is" slide, built from the template's process slide
+# the first-pass blocks below fill these 20 slides; the final pass fills the rest (11, 17, 18) and rewrites text
+S = [ALL[i] for i in [0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22]]
 DARK = RGBColor(0x1C, 0x3A, 0x2B)
 
 
@@ -394,29 +395,6 @@ notes(s, "About 35 seconds.\n"
          "Then I'd raise more of the Tamiami Trail road onto bridges and fill old canals so the water can move "
          "south again. More fresh water pushes back the salt water and protects the drinking water.")
 
-# ---------------------------------------------------------------- 16 invaders and habitat (six cells)
-s = S[15]
-fill(shape(s, 200), ["Goals 2 and 3: invaders and habitat"])
-cells = [(201, "Python removal", "Paid hunters, detector dogs, radio-tagged scout snakes and eDNA tests. Over 23,000 removed since 2000."),
-         (202, "Pet amnesty", "Owners can turn in exotic pets with no penalty, so fewer get released."),
-         (203, "Insects for melaleuca", "Weevils and psyllids have cut its seed production by up to 90%."),
-         (205, "Controlled burns", "Planned fires copy natural lightning fires and keep woody invaders down."),
-         (206, "Panther crossings", "Underpasses with fencing, plus protected land that links habitats."),
-         (207, "Education", "Use the panther as a flagship species, and ask people to use less lawn fertilizer.")]
-for num, h, b in cells:
-    headed(shape(s, num), h, b, size=12)
-notes(s, "About 40 seconds.\n"
-         "For invaders, I'd keep paying python hunters year-round and add the newer tools: detector dogs, "
-         "radio-tagged scout snakes that lead trackers to breeding females, and eDNA tests that find snakes from "
-         "traces in the water. Over 23,000 pythons have been removed since 2000. Taking out breeding females "
-         "lowers the birth rate, which slows the population's growth.\n"
-         "FWC's Exotic Pet Amnesty program lets people turn in pets instead of dumping them. For melaleuca, insects "
-         "that eat it have cut its seed production by up to 90 percent. That's the biological pest control the "
-         "textbook mentions. Controlled burns copy natural fires.\n"
-         "For habitat, I'd build more wildlife crossings and protect land that connects the panther's range. And "
-         "I'd use the panther as a flagship species, since people care about it a lot more than they care about "
-         "periphyton.")
-
 # ---------------------------------------------------------------- 17 partners (table)
 s = S[16]
 fill(shape(s, 150), ["Who I'd work with"])
@@ -564,7 +542,8 @@ for num, y in [(194, 1.65 + 0.78), (195, 2.98 + 0.78)]:
     textbox(s, 6.7, y + 0.15, 1.6, 0.28, "flows south", 9, RGBColor(0x5B, 0x6A, 0x62))
 
 # ---------------------------------------------------------------- final pass: sentence titles, short on-screen text
-# (assertion-evidence titles; short phrases on screen because the narration explains them)
+# Assertion-evidence titles; short phrases on screen with each term glossed; no textbook chapter tags,
+# so the deck stands on its own. ALL indexes are the 23-slide order in structure_from_template.py.
 def tb_starting(slide, start):
     return [sh for sh in slide.shapes if sh.has_text_frame and sh.text_frame.text.startswith(start)][0]
 
@@ -572,17 +551,21 @@ def cells_fill(slide, items, size=12):
     for num, h, b in items:
         headed(shape(slide, num), h, b, size=size)
 
+def calibri(sh):
+    for p_ in sh.text_frame.paragraphs:
+        for r in p_.runs: r.font.name = "Calibri"
+
 s = ALL[2]
 fill(shape(s, 189), ["The Everglades is a slow, wide river"])
-fill(tb_starting(s, "A huge"), ["Nicknamed the River of Grass: water creeps south from the lake, through sawgrass, to the sea."], size=10.5)
+fill(tb_starting(s, "A huge"), ["A huge freshwater wetland: shallow water creeps south from the lake, through "
+                                "sawgrass, to the sea."], size=10.5)
 
 s = ALL[3]
 fill(shape(s, 117), ["Inside: mostly sawgrass marsh"], size=22, color=DARK)
-fill(shape(s, 118), ["Sawgrass marsh, cypress swamps, tree islands, and mangroves at the coast (Ch 46.3)",
+fill(shape(s, 118), ["Sawgrass marsh, cypress swamps, tree islands, and mangroves at the coast",
                      "Subtropical: wet from May to November, dry from December to April",
                      "Everglades National Park: 1.5 million acres at the southern end"], size=13)
-for p_ in shape(s, 118).text_frame.paragraphs:
-    for r in p_.runs: r.font.name = "Calibri"
+calibri(shape(s, 118))
 
 s = ALL[4]
 fill(shape(s, 200), ["Abiotic factors: water matters most"])
@@ -591,17 +574,18 @@ cells_fill(s, [(201, "Water", "How deep it gets and how long it floods decide wh
                (203, "Rock and soil", "Limestone under peat, which is dead sawgrass that rots slowly"),
                (205, "Nutrients", "Very little phosphorus; native plants are adapted to that"),
                (206, "Salinity", "Fresh inland, brackish (slightly salty) at the coast, salty in Florida Bay"),
-               (207, "Disturbances", "Fire, hurricanes and drought, which are density-independent (Ch 44.4)")], size=13)
+               (207, "Disturbances", "Fire, hurricanes and drought: density-independent, since they hit no "
+                                     "matter how crowded a population is")], size=13)
 
 s = ALL[5]
 fill(shape(s, 108), ["Plants and animals: who lives here"])
-headed(shape(s, 109), "Plants", "Sawgrass (a sedge), cypress, three kinds of mangrove, tree islands, pine "
-       "rocklands and seagrass", size=13)
+headed(shape(s, 109), "Plants", ["Sawgrass, a sedge (grass-like plant) with saw-toothed edges",
+       "Cypress, mangroves, tree islands, pine rocklands, seagrass"], size=13)
 headed(shape(s, 110), "Animals", "Wading birds, snail kites, crocodiles, manatees, deer, bobcats, fish and "
        "insects", size=13)
-headed(shape(s, 111), "Two from the textbook", ["Alligator: a keystone species. Gator holes hold water in the dry "
-       "season (Ch 47.4).", "Florida panther: a K-strategist with a huge range and few young. About 120 to 230 in "
-       "2017 (Ch 44.5)."], size=13)
+headed(shape(s, 111), "Two important roles", ["Alligator: a keystone species, with an effect far bigger than its "
+       "numbers. Gator holes hold water in the dry season.", "Florida panther: a K-strategist, big and slow-breeding "
+       "with few young. About 120 to 230 in 2017."], size=13)
 
 s = ALL[6]
 fill(shape(s, 101), ["Microbes, protists and fungi feed the system"])
@@ -618,55 +602,90 @@ s = ALL[9]
 fill(shape(s, 117), ["Burmese pythons spread fast"], size=22, color=DARK)
 fill(shape(s, 118), ["From Southeast Asia; most likely released or escaped pets",
                      "Few predators, about 50 eggs at a time, eat almost anything",
-                     "Fast growth, like the exponential model (Ch 44.3)",
-                     "Invasive plants too: melaleuca and Brazilian pepper"], size=13)
-for p_ in shape(s, 118).text_frame.paragraphs:
-    for r in p_.runs: r.font.name = "Calibri"
+                     "Numbers grew fast, like exponential growth",
+                     "Tens of thousands live in South Florida now"], size=13)
+calibri(shape(s, 118))
 
 s = ALL[10]
 fill(tb_starting(s, "What the pythons"), ["Mammals crashed after pythons spread"], size=15)
 
-s = ALL[12]
+s = ALL[11]   # new: invasive plants (template title + list slide)
+fill(shape(s, 82), ["Invasive plants crowd out native ones"])
+fill(shape(s, 83), ["Melaleuca: an Australian tree planted in Florida from the late 1800s, partly to dry out wet "
+                    "land. It grows into dense forests that replace the marsh.",
+                    "Brazilian pepper: a shrub that takes over disturbed land",
+                    "Old World climbing fern: smothers tree islands and carries fire up into the treetops",
+                    "Native species didn't evolve with these invaders, so they have few defenses"], size=13)
+
+s = ALL[12]   # climate panel: same text, chapter tag removed
+pn = shape(s, 125)
+fill(pn, [(0, "Salt water is moving in"),
+          (1, "Seas have risen about 8 inches since the 1880s and may rise 1 to 4 more feet by 2100."),
+          (1, "Salt kills sawgrass roots and the peat collapses. Mangroves like this one move into the marsh."),
+          (1, "Salt can reach the Biscayne Aquifer (drinking water), and warmer water brings algae blooms and "
+              "stronger storms.")], color=DARK)
+for i, p_ in enumerate(pn.text_frame.paragraphs):
+    for r in p_.runs:
+        r.font.size = Pt(24 if i == 0 else 13); r.font.name = "Cambria" if i == 0 else "Calibri"
+    p_.space_after = Pt(6)
+
+s = ALL[13]
 fill(shape(s, 82), ["Humans and manufacturing did the most damage"])
 fill(shape(s, 83), ["Canals drained it for farms and cities: 1,400+ miles of canals and levees, and over half "
-                    "the Everglades gone (Ch 47.3)",
-                    "Farm fertilizer adds phosphorus, so cattails crowd out sawgrass (Ch 45.3)",
+                    "the Everglades gone. Habitat loss is the top cause of extinction.",
+                    "Farm fertilizer adds phosphorus, so cattails crowd out sawgrass",
                     "Incinerators and power plants release mercury, which builds up in fish, birds and panthers "
-                    "(biomagnification, Ch 46.3)",
+                    "(biomagnification)",
                     "Roads split the habitat, and cars kill panthers"], size=13)
 
-s = ALL[14]
-fill(shape(s, 189), ["My plan has three goals"])
-fill(tb_starting(s, "Based on"), ["Following the textbook's restoration steps: start fast, copy nature, and aim for "
-                                  "sustainable development (Ch 47.4)"], size=10.5)
-
 s = ALL[15]
-headed(shape(s, 109), "Store", "Finish the EAA Reservoir south of Lake Okeechobee (due 2029)", size=13)
-headed(shape(s, 110), "Clean", "Expand the Stormwater Treatment Areas, built marshes that have cut phosphorus "
-       "about 80%", size=13)
-headed(shape(s, 111), "Flow", "Raise the Tamiami Trail onto bridges and fill old canals so water flows south", size=13)
+fill(shape(s, 189), ["My plan has three goals"])
+fill(tb_starting(s, "Based on"), ["Following three restoration steps: start fast, copy nature, and aim for "
+                                  "sustainable development (an ecosystem that keeps itself going)"], size=10.5)
 
 s = ALL[16]
-cells_fill(s, [(201, "Python removal", "Paid hunters, sniffer dogs, scout snakes, eDNA tests; 23,000+ removed since 2000"),
-               (202, "Pet amnesty", "Exotic pets turned in with no penalty instead of released"),
-               (203, "Insects for melaleuca", "Weevils and psyllids cut its seeds by up to 90% (biological control)"),
-               (205, "Controlled burns", "Planned fires that copy natural lightning fires"),
-               (206, "Panther crossings", "Underpasses, plus protected land that links habitats"),
-               (207, "Education", "The panther as a flagship species; less lawn fertilizer")], size=12)
+fill(shape(s, 108), ["Goal 1: get the water right"])
+headed(shape(s, 109), "Store", "Finish the EAA Reservoir, a huge storage basin on former farmland south of Lake "
+       "Okeechobee (due 2029)", size=13)
+headed(shape(s, 110), "Clean", "Expand the Stormwater Treatment Areas, built marshes whose plants have cut "
+       "phosphorus about 80%", size=13)
+headed(shape(s, 111), "Flow", "Lift the Tamiami Trail, a highway that blocks the flow like a dam, onto bridges, "
+       "and fill old canals", size=13)
 
-s = ALL[17]
-fill(shape(s, 150), ["Who I'd work with, and why"])
+s = ALL[17]   # new: goal 2
+fill(shape(s, 108), ["Goal 2: stop the invaders"])
+headed(shape(s, 109), "Remove pythons", ["Paid hunters, sniffer dogs and scout snakes (radio-tagged males that "
+       "lead trackers to females)", "eDNA tests: traces of snake DNA in the water show where they are",
+       "23,000+ removed since 2000"], size=12)
+headed(shape(s, 110), "Stop new releases", ["Pet amnesty from FWC (Florida Fish and Wildlife Conservation "
+       "Commission): turn in exotic pets with no penalty"], size=12)
+headed(shape(s, 111), "Insects vs. melaleuca", ["Weevils and psyllids that eat melaleuca cut its seeds by up to "
+       "90%", "This is biological control: using a natural enemy"], size=12)
 
-s = ALL[18]
-fill(shape(s, 108), ["It can last, but expect pushback"])
-headed(shape(s, 109), "Why it should", ["Natural water flow lets the wetland do the work (Ch 47.4)",
-       "Proof: phosphorus down about 80%, melaleuca seeds down up to 90%"], size=13)
-headed(shape(s, 110), "Pushback", ["Cost: about $8 billion in 2000, about $23 billion now",
-       "Farm groups, flood worries, hard-to-find pythons"], size=13)
-headed(shape(s, 111), "Community and economy", ["Safer drinking water and fewer algae blooms",
-       "Jobs in construction, python removal and tourism", "Costs: taxes and some farmland"], size=13)
+s = ALL[18]   # new: goal 3
+fill(shape(s, 108), ["Goal 3: reconnect the habitat"])
+headed(shape(s, 109), "Panther crossings", ["Underpasses and fencing so panthers can cross highways",
+       "Protected land that links habitats"], size=13)
+headed(shape(s, 110), "Controlled burns", ["Planned fires that copy natural lightning fires and keep woody "
+       "invaders down"], size=13)
+headed(shape(s, 111), "Education", ["The panther as a flagship species: a loved animal that wins public support",
+       "Less lawn fertilizer"], size=13)
 
 s = ALL[19]
+fill(shape(s, 150), ["Who I'd work with, and why"])
+
+s = ALL[20]
+fill(shape(s, 108), ["The plan can last, but expect pushback"])
+headed(shape(s, 109), "Why it would last", ["Natural water flow does the upkeep: plants filter phosphorus, peat "
+       "rebuilds, fresh water holds back salt", "It already works: phosphorus down about 80%, melaleuca seeds down "
+       "up to 90%"], size=12)
+headed(shape(s, 110), "Pushback and costs", ["Cost: about $8 billion in 2000, about $23 billion now",
+       "Farm groups and flood worries", "Pythons can't be wiped out, so the spending never ends",
+       "Taxes and some farmland"], size=12)
+headed(shape(s, 111), "Benefits to the community and economy", ["Safer drinking water and fewer algae blooms",
+       "Jobs in construction, python removal and tourism"], size=12)
+
+s = ALL[21]
 fill(shape(s, 370), ["This is a 30-year job"])
 
 # ---------------------------------------------------------------- speaker notes = the video script

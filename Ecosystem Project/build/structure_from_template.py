@@ -6,7 +6,7 @@ import sys, os, re, shutil, subprocess, zipfile
 TPL, WORK, SK, OUT = sys.argv[1:5]
 
 # Output order: template slide number for each output slide.
-ORDER = [1, 4, 17, 10, 18, 9, 8, 13, 26, 10, 16, 11, 6, 4, 17, 9, 18, 13, 9, 28, 6]
+ORDER = [1, 4, 17, 10, 18, 9, 8, 13, 26, 10, 16, 6, 11, 6, 4, 17, 9, 9, 9, 13, 9, 28, 6]
 
 FONT_MAP = {"Kalam": "Cambria", "Merriweather": "Calibri", "Montserrat": "Calibri"}
 

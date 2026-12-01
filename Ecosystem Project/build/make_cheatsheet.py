@@ -23,7 +23,7 @@ def para(runs, size=11, after=2, before=0):
 
 h = para([("Video Cheat Sheet: Saving the River of Grass", True)], size=16, after=2)
 para([("Aim for about 8 minutes (you're allowed 5 to 10). Explain it like you're talking to a friend and glance at the "
-       "slides instead of reading them. Click straight past slides 2, 9 and 14. The full word-for-word script is in "
+       "slides instead of reading them. Click straight past slides 2, 9 and 15. The full word-for-word script is in "
        "Video Script.docx; this page is the outline.", False)], after=4)
 para([("The story in 3 sentences", True)], size=12, after=1)
 para([("1) The Everglades is a shallow, slow \"River of Grass\" running from Lake Okeechobee to Florida Bay. 2) Canals, "
@@ -31,24 +31,26 @@ para([("1) The Everglades is a shallow, slow \"River of Grass\" running from Lak
        "reconnect habitat over 30 years.", False)], after=5)
 
 rows = [
-    ("1", "Title", "Hook: looks like a swamp, really a river; a pet snake nearly wiped out the raccoons; then the plan of the talk", "0:12"),
-    ("3", "Where it is", "Lake Okeechobee is the source; the River of Grass is the slow sheet of water; it ends at Florida Bay", "0:30"),
-    ("4", "Inside", "Sawgrass marsh, cypress, tree islands, mangroves (46.3); warm all year; park is 1.5M acres", "0:20"),
-    ("5", "Abiotic", "Water depth and flooding time; peat over limestone; low phosphorus; fire and hurricanes are density-independent (44.4)", "0:30"),
-    ("6", "Plants, animals", "Sawgrass is a sedge; alligator is keystone (gator holes, 47.4); panther is a K-strategist, 120 to 230 in 2017 (44.5)", "0:35"),
-    ("7", "Microbes etc.", "Periphyton (cyanobacteria and diatoms) is the food base; bacteria make mercury more toxic; methanogens; fungi decompose", "0:25"),
-    ("8", "Who eats whom", "Producers, primary and secondary consumers, top predators; only about 10% passes on (45.3)", "0:18"),
-    ("10", "Pythons", "Likely released pets; few predators, about 50 eggs, eats anything, so fast growth (44.3); melaleuca too", "0:28"),
-    ("11", "Python numbers", "99% fewer raccoons and opossums, 88% fewer bobcats since the late 1990s", "0:18"),
-    ("12", "Salt water", "Sea up 8 in, 1 to 4 ft more by 2100 (45.4); salt 1+ km inland, peat collapses, mangroves move in; drinking water", "0:30"),
-    ("13", "Humans", "1,400+ miles of canals, over half gone (47.3); fertilizer brings cattails (45.3); mercury biomagnifies (46.3)", "0:40"),
-    ("15", "Three goals", "Water, invaders, habitat; start fast, copy nature, sustainable development (47.4)", "0:22"),
-    ("16", "Goal 1", "Store (reservoir, 2029), clean (built marshes, about 80% less phosphorus), flow (bridges, fill canals)", "0:30"),
-    ("17", "Goals 2 and 3", "Hunters, dogs, scout snakes, eDNA (23,000+); pet amnesty; insects (90%); burns; crossings; less fertilizer", "0:35"),
-    ("18", "Partners", "Say who and why for each one", "0:25"),
-    ("19", "Will it last?", "The wetland does the work once water flows; pushback: $8B to $23B, farms, flooding; payoff: water, jobs, tourism", "0:30"),
-    ("20", "Timeline", "Year 1, burns and insects, 2029 reservoir, crossings by year 10, canals; recap the three goals; thanks", "0:28"),
-    ("21", "References", "\"These are the sources I used\"", "0:04"),
+    ("1", "Title", "Hook: a swamp that is really a river; a pet snake wiped out raccoons; roadmap", ""),
+    ("3", "Slow, wide river", "Freshwater wetland; water creeps from Lake Okeechobee to Florida Bay", ""),
+    ("4", "Inside", "Sawgrass marsh, cypress, tree islands, mangroves; warm all year; park is 1.5M acres", ""),
+    ("5", "Abiotic", "Water depth and flooding; peat; low phosphorus; brackish; density-independent", ""),
+    ("6", "Plants, animals", "Sawgrass is a sedge; alligator keystone (gator holes); panther K-strategist (few young), 120 to 230", ""),
+    ("7", "Microbes etc.", "Periphyton is the food base; methylmercury; methanogens; protozoans; fungi", ""),
+    ("8", "Food web", "Producers, primary and secondary consumers, top predators; about 10% passes up", ""),
+    ("10", "Pythons", "Likely released pets; few predators, 50 eggs, eat anything; exponential growth; tens of thousands", ""),
+    ("11", "Python numbers", "99% fewer raccoons and opossums, 88% fewer bobcats since the late 1990s", ""),
+    ("12", "Invasive plants", "Melaleuca (Australian tree, dense forests), Brazilian pepper, climbing fern; natives lack defenses", ""),
+    ("13", "Salt water", "Sea up 8 in, 1 to 4 ft more by 2100; salt 1+ km inland, peat collapses; Biscayne Aquifer", ""),
+    ("14", "Humans", "1,400+ miles of canals, over half gone; fertilizer brings cattails; mercury biomagnifies", ""),
+    ("16", "Three goals", "Water, invaders, habitat; start fast, copy nature, sustainable development", ""),
+    ("17", "Goal 1", "Store (EAA Reservoir, 2029), clean (Stormwater Treatment Areas, 80%), flow (Tamiami Trail bridges)", ""),
+    ("18", "Goal 2", "Hunters, dogs, scout snakes, eDNA (23,000+); FWC pet amnesty; insects vs. melaleuca (biocontrol)", ""),
+    ("19", "Goal 3", "Panther underpasses and linked land; controlled burns; panther as flagship; less fertilizer", ""),
+    ("20", "Partners", "Say who and why for each one", ""),
+    ("21", "Will it last?", "Wetland does the upkeep; pushback: cost, farms, floods, endless python costs", ""),
+    ("22", "Timeline", "Year 1, burns and insects, 2029 reservoir, crossings by year 10, canals; recap the three goals", ""),
+    ("23", "References", "\"These are the sources I used\"", ""),
 ]
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from script_final import SCRIPT
