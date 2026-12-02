@@ -916,6 +916,8 @@ TERM_INDEX[27] = [
 ]
 
 
-from unit3_index import GLOSSARY as _glossary, TERM_INDEX as _term_index   # noqa: E402  Unit 3 (Ch 28-30)
-GLOSSARY.update(_glossary)
-TERM_INDEX.update(_term_index)
+import unit3_index as _u3   # noqa: E402  Unit 3 (Ch 28-30)
+import unit5_index as _u5   # noqa: E402  Unit 5 (Ch 44-47)
+for _mod in (_u3, _u5):
+    GLOSSARY.update(_mod.GLOSSARY)
+    TERM_INDEX.update(_mod.TERM_INDEX)

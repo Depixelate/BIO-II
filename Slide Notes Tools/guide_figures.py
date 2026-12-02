@@ -17,6 +17,8 @@ import build_slide_notes as B
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = glob.glob(os.path.join(HERE, "..", "Official Textbook", "*.pdf"))
 DPI = 200
+JPEG_ABOVE = 300_000   # bytes: a PNG bigger than this is tried as a JPEG
+JPEG_QUALITY = 88
 
 
 def _pictures(shapes, dx=0, dy=0):
@@ -75,6 +77,15 @@ class Figures:
         return self._save(page, pymupdf.Rect(*clip) & page.rect, f"b{page_no}_{int(clip[1])}.png")
 
     def _save(self, page, clip, name):
-        path = os.path.join(self.tmp, name)
-        page.get_pixmap(dpi=DPI, clip=clip).save(path)
+        """PNG for line art; a photo, which PNG stores badly, as a JPEG when that is much smaller (a 200-dpi PNG
+        photo can be several MB, and GitHub refuses files over 100 MB)."""
+        pix = page.get_pixmap(dpi=DPI, clip=clip)
+        data, ext = pix.tobytes("png"), ".png"
+        if len(data) > JPEG_ABOVE:
+            jpeg = pix.tobytes("jpeg", jpg_quality=JPEG_QUALITY)
+            if len(jpeg) < len(data) / 2:
+                data, ext = jpeg, ".jpg"
+        path = os.path.join(self.tmp, os.path.splitext(name)[0] + ext)
+        with open(path, "wb") as f:
+            f.write(data)
         return path, clip.width / clip.height

@@ -258,6 +258,14 @@ For each chapter:
   - Builder: `{"big"}` and `{"check"}` items, `**bold**` terms; the printable copy now names the textbook figure where the reading copy shows it.
   - Result: guides reading copy 47 pages, printable 13 pages (7 sheets). Notes and index unchanged (Ch 28 9 sheets, Ch 29 7, Ch 30 7). All checks pass; independent check: 2,008 index codes, the slices, and 370 printable-guide codes, 0 problems.
 
+- 2026-12-02, Unit 5 (Ch 44–47), the user's request: "Do the same thing that you did for Chapters 28-30 for Chapters 44-47" (the decks were pushed to main the same day):
+  - New `unit5_data.py`, `unit5_index.py`, `unit5_guides.py`; the four decks added to `DECKS`. Every slide compared with the textbook (pp. 813–897): 22 "Textbook:" corrections, 5 garbled figure descriptions replaced by the textbook figure's (`FIG_TEXT`: 44.2.16, 45.3.57, 46.3.47, 47.1.15, 47.3.45), typo fixes; all in the new `Unit 5 Study Guide.md`, with three points to ask the professor (the tropics' 26.5° vs 23.5°, the trade winds' direction, the barnacle example).
+  - Figure descriptions as bullet points; the final review also rewrote about 25 short alt texts ("Set of 2 panels shows ..." filler, a four-panel figure called three panels, "(c )") and typeset the formulas (N₂, NH₄⁺, NO₃⁻, H₂O).
+  - Glossary / term index per chapter: 47 / 117, 56 / 142, 58 / 138, 46 / 106; clues 63 / 75 / 63 / 54; 11–12 lookup tables each. Fixed `listed()` in `build_print_notes.py` so a glossary term with a non-ASCII letter (Müllerian) matches its index entry.
+  - Quick guides by the research-based rules, compared side by side and evened out: guide words per slide 70 / 61 / 71 / 65; self-test questions 22 / 22 / 22 / 21; diagrams 18 / 25 / 22 / 14 (79 in all; Ch 47 uses every one of its 14 picture slides). Added the missing Ch 47 slide points, analogies with their limits, misconception notes, and the heterotroph word root (textbook p. 317, Ch 18; the autotroph root is only in Ch 20, which isn't used).
+  - `guide_figures.py` now stores photos as JPEG when that is under half the PNG size: the reading copy fell from 130 MB (over GitHub's 100 MB limit) to about 21 MB.
+  - `--fit` gives 13 pt. Result: Ch 44, 45 and 46 9 sheets each, Ch 47 8 (budget 10). Unit 5 Printed Notes 46 pages, Index 23; guides reading copy 69 pages, printable 18 pages (9 sheets). All build checks pass (2,890 index codes); an independent check of 1,446 unit-index codes and 534 printable-guide codes against the main notes' printed page numbers found 0 problems. The four decks' checksums are unchanged.
+
 ## Sources for how this plan is written (official OpenAI guidance only)
 - OpenAI Codex best practices: a prompt with Goal / Context / Constraints / Done when; `AGENTS.md`; `PLANS.md`; verification. https://learn.chatgpt.com/guides/best-practices
 - OpenAI, "Using GPT-6": autonomy and follow-through, when to ask, reasoning effort, testing. https://developers.openai.com/api/docs/guides/latest-model

@@ -35,6 +35,10 @@ DECKS = {
     28: "Mader_Biology14e_PPT_Ch28_ACCESS.pptx",   # Unit 3
     29: "Mader_Biology14e_PPT_Ch29_ACCESS.pptx",
     30: "Mader_Biology14e_PPT_Ch30_ACCESS.pptx",
+    44: "Mader_Biology14e_PPT_Ch44_ACCESS.pptx",   # Unit 5
+    45: "Mader_Biology14e_PPT_Ch45_ACCESS.pptx",
+    46: "Mader_Biology14e_PPT_Ch46_ACCESS.pptx",
+    47: "Mader_Biology14e_PPT_Ch47_ACCESS.pptx",
 }
 HEADERS = ["CLARIFICATION", "IMAGE DESCRIPTION", "NOT EXPLAINED ON ANY SLIDE", "NOT EXPLAINED YET",
            "HOME NOTE", "ADDS TO", "COVERED ELSEWHERE", "EXAM FOCUS"]
