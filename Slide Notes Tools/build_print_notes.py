@@ -487,7 +487,7 @@ def name_parts(name):
 
 def listed(term, names):
     """A term can be found alphabetically: some line's name starts with the first 5 letters of its first word."""
-    word = re.sub(r"[^a-z0-9+,-]", "", term.lower().split()[0])[:5]
+    word = re.sub(r"[^\w+,-]", "", term.lower().split()[0])[:5]   # \w keeps letters such as the ü of Müllerian
     return any(n.lower().startswith(word) for n in names)
 
 

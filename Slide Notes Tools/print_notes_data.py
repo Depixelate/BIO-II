@@ -1486,15 +1486,18 @@ UNITS = {"Unit 2": CHAPTERS}
 FONT_SIZES = {"Unit 2": FONT_SIZE}   # each unit's body font size (the largest that fits, or the user's choice)
 
 import unit3_data as _u3   # noqa: E402  Ch 28-30
-for _name, _value in vars(_u3).items():   # its tables join the ones above
-    if _name in ("CHAPTER_NAMES", "TEXT_ALT_MATCH", "TA_SKIP", "CYCLES", "FRAMES", "FRAME_EXTRA", "FIG_SKIP",
-                 "CAPTIONS", "PROCESS", "CORRECTIONS", "TYPO_FIX", "SLIDE_TEXT", "FIG_FIX", "FIG_SPLIT", "FIG_TEXT"):
-        globals()[_name].update(_value)
-    elif _name == "PRINT_BOTH":
-        PRINT_BOTH |= _value
-    elif _name in ("TABLES", "SEQUENCES", "PLOIDY", "USES", "CLUES"):
-        globals()[_name] += _value
-UNITS["Unit 3"], FONT_SIZES["Unit 3"] = _u3.CHAPTERS, _u3.FONT_SIZE
+import unit5_data as _u5   # noqa: E402  Ch 44-47
+for _unit, _mod in (("Unit 3", _u3), ("Unit 5", _u5)):
+    for _name, _value in vars(_mod).items():   # its tables join the ones above
+        if _name in ("CHAPTER_NAMES", "TEXT_ALT_MATCH", "TA_SKIP", "CYCLES", "FRAMES", "FRAME_EXTRA", "FIG_SKIP",
+                     "CAPTIONS", "PROCESS", "CORRECTIONS", "TYPO_FIX", "SLIDE_TEXT", "FIG_FIX", "FIG_SPLIT",
+                     "FIG_TEXT"):
+            globals()[_name].update(_value)
+        elif _name == "PRINT_BOTH":
+            PRINT_BOTH |= _value
+        elif _name in ("TABLES", "SEQUENCES", "PLOIDY", "USES", "CLUES"):
+            globals()[_name] += _value
+    UNITS[_unit], FONT_SIZES[_unit] = _mod.CHAPTERS, _mod.FONT_SIZE
 
 
 def select_unit(name):

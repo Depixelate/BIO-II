@@ -830,5 +830,7 @@ QUICK_GUIDE[27] = {
 }
 
 
-from unit3_guides import QUICK_GUIDE as _guides   # noqa: E402  Unit 3 (Ch 28-30)
-QUICK_GUIDE.update(_guides)
+import unit3_guides as _u3   # noqa: E402  Unit 3 (Ch 28-30)
+import unit5_guides as _u5   # noqa: E402  Unit 5 (Ch 44-47)
+for _mod in (_u3, _u5):
+    QUICK_GUIDE.update(_mod.QUICK_GUIDE)
