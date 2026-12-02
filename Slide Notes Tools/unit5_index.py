@@ -46,7 +46,7 @@ GLOSSARY[44] = [
     ("Life history", "a population's pattern of births per reproduction, age at reproduction, life span and chance "
      "of living it", 29),
     ("r-selection / K-selection", "favors fast reproduction in unstable places, population low relative to K / "
-     "favors competitive ability in stable places, population near K", 31),
+     "favors competitive ability in stable places, population tends to be near K", 31),
     ("r-strategists (opportunistic species)", "many small offspring, early maturity, short life, little parental "
      "care; good colonizers (bacteria, insects, rodents)", 32),
     ("K-strategists (equilibrium species)", "few offspring, large body, late maturity, long life, parental care; "
@@ -54,7 +54,7 @@ GLOSSARY[44] = [
     ("Doubling time", "the time a population takes to double; 35 to 60+ years for humans", 35),
     ("MDCs / LDCs", "more-developed countries: slow growth, high standard of living / less-developed: rapid growth, "
      "low standard of living", 36),
-    ("Demographic transition", "the death rate falls, then the birth rate falls, so growth stabilizes", 36),
+    ("Demographic transition", "the death rate falls, then the birthrate falls, so growth stabilizes", 36),
     ("Replacement reproduction", "each couple has just enough children to replace themselves; a youthful population "
      "still grows", 39),
     ("Zero population growth", "no increase in population size", 39),
@@ -77,8 +77,8 @@ GLOSSARY[44] = [
      "which reduces nitrogen fertilizer use", 59),
     ("Organic farming / integrated pest management", "farming without synthetic pesticides and herbicides / "
      "pest control with beneficial insects and natural predators (biocontrol)", 59),
-    ("Contour / terrace farming", "plowing along the land's contours / cutting steps into slopes; both prevent "
-     "erosion", 59),
+    ("Contour / terrace farming", "plowing along the land's contours / cutting steps into slopes; both reduce "
+     "erosion and topsoil loss (textbook)", 59),
     ("Impervious surfaces", "pavement and roofs that water can't soak into, so pollutants run off", 60),
     ("Green roofs / urban sprawl", "roofs covered with plants / cities spreading outward over the land", 61),
 ]
@@ -502,14 +502,14 @@ GLOSSARY[46] = [
     ("Humus", "the organic matter from decaying fallen leaves that makes the soil fertile", 25),
     ("Tropical rain forest", "the warm, very wet biome near the equator: the richest land biome, with about half of "
      "Earth's biodiversity", 27),
-    ("Epiphytes", "plants that grow on other plants (bromeliads, orchids, ferns) but have their own roots, which "
+    ("Epiphytes", "plants that grow on other plants (bromeliads, orchids, ferns) but usually have their own roots, which "
      "take moisture and minerals from the air", 27),
     ("Lianas", "woody vines that climb tropical trees into the canopy", 29),
     ("Slash-and-burn agriculture", "cutting and burning rain forest so the ash fertilizes crops for a few years; it "
      "works on a small scale", 28),
     ("Laterite", "the reddish iron and aluminum oxide residue of rain-forest soil; once cleared, it bakes "
      "brick-hard and can't support crops", 28),
-    ("Shrubland / chaparral", "land with dry summers and wet winters, covered by shrubs (woody plants shorter than "
+    ("Shrubland / chaparral", "land that tends to have dry summers and wet winters, covered by shrubs (woody plants shorter than "
      "trees, with no large trunk) / the dense, fire-prone shrubland of California", 31),
     ("Temperate grassland (prairie) / savanna", "grassland with very cold winters, hot dry summers and fertile "
      "soil / tropical grassland with a cool dry and a hot rainy season and a few trees", 33),
@@ -538,7 +538,7 @@ GLOSSARY[46] = [
     ("Mudflats / mangrove swamps", "muddy coastal flats exposed at low tide, used by migrant birds / tropical coastal "
      "swamps of salt-tolerant mangrove trees (textbook)", 50),
     ("Intertidal zone", "the shore between the high-tide and low-tide marks", 51),
-    ("Coral reef", "a shallow, warm, tropical community built by stony corals with limestone skeletons", 53),
+    ("Coral reef", "a community found mostly in shallow, warm, tropical water, built by stony corals with limestone skeletons", 53),
     ("Zooxanthellae", "microscopic algae living in corals; the algae photosynthesize by day and the corals feed by "
      "night (mutualism)", 53),
     ("Filter feeders / scavengers", "animals that strain food particles from the water / animals that eat dead "

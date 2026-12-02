@@ -7,9 +7,8 @@ Sources: the four decks (Mader Biology 14e, Ch 44-47) and the textbook (Mader, B
 CHAPTERS = [44, 45, 46, 47]
 CHAPTER_NAMES = {44: "Population Ecology", 45: "Community and Ecosystem Ecology",
                  46: "Major Ecosystems of the Biosphere", 47: "Conservation of Biodiversity"}
-# body font of the Unit 5 chapter and unit files: the largest size that fits the sheet budget with a page to spare
-# (build_print_docx.py --unit 5 --fit)
-FONT_SIZE = 13   # the --fit result (Dec 2)
+# body font of the Unit 5 chapter and unit files (main notes, index, printable quick guides)
+FONT_SIZE = 11   # the user's choice (Dec 2) for the main notes, index and printable quick guides; --fit gave 13
 
 
 def s44(*ns):
@@ -314,7 +313,7 @@ TABLES += [
          ["Population", "low relative to K", "near K"],
          ["Offspring", "many, small; little or no care; many die", "few, large; much care; most survive"],
          ["Adults", "small, mature early, short life span", "large, mature late, long life span"],
-         ["Strength", "good dispersers and colonizers", "strong competitors"],
+         ["Strength", "tend to be good dispersers and colonizers", "tend to be strong competitors"],
          ["Examples", "bacteria, some fungi, many insects, rodents, annual plants, dandelions",
           "long-lived plants, birds of prey, large mammals, bears"],
      ]},
@@ -446,7 +445,7 @@ CLUES += [
         ("few large offspring, much care, strong competitors", "K-strategists (equilibrium species)", s44(33)),
         ("dandelion / bear", "r-strategist / K-strategist", s44(34)),
         ("time it takes a population to double", "doubling time", s44(35)),
-        ("death rate falls, then the birth rate falls", "demographic transition", s44(36)),
+        ("death rate falls, then the birthrate falls", "demographic transition", s44(36)),
         ("slow growth, high standard of living", "more-developed countries (MDCs)", s44(36)),
         ("rapid growth, low standard of living", "less-developed countries (LDCs)", s44(37)),
         ("a large share of the population is young", "youthful profile", s44(39)),
@@ -1337,7 +1336,7 @@ TABLES += [
          (["Canopy", "the top layer, formed by the tallest trees"], s46(25, 27, 29)),
          (["Understory", "the shorter trees below the canopy"], s46(25, 27, 29)),
          (["Humus", "the layer of fallen, decaying leaves that makes deciduous-forest soil fertile"], s46(25)),
-         (["Epiphytes", "plants that grow on other plants, with roots that absorb moisture and minerals from "
+         (["Epiphytes", "plants that grow on other plants, usually with roots of their own that absorb moisture and minerals from "
                         "the air (bromeliads, orchids, ferns)"], s46(27, 29, 30)),
          (["Lianas", "woody vines that climb into the canopy"], s46(29)),
          (["Slash-and-burn", "the ash from burned trees feeds crops for a few years; works on a small scale "
@@ -1387,7 +1386,7 @@ TABLES += [
                         "rocky shores"], s46(50, 52)),
          (["Intertidal zone", "between high- and low-tide marks: barnacles above, brown algae in the middle, "
                               "seaweeds below"], s46(51)),
-         (["Coral reefs", "shallow, warm, sunlit tropical water; stony corals with zooxanthellae (mutualism)"],
+         (["Coral reefs", "mostly shallow, warm, sunlit tropical water; stony corals with zooxanthellae (mutualism)"],
           s46(53)),
      ]},
     {"ch": 46, "title": "Ocean zones", "head": ["Zone", "Features"],
@@ -1421,7 +1420,7 @@ TABLES += [
          (["arctic tundra vs alpine tundra", "near the poles vs near mountain peaks"], s46(14, 18)),
          (["taiga vs montane coniferous forest vs temperate rain forest", "the northern band vs on mountains vs "
                                                                          "the wet Pacific coast"], s46(20, 23)),
-         (["temperate deciduous forest vs tropical rain forest", "seasons, leaves shed vs always warm, wet, most "
+         (["temperate deciduous forest vs tropical rain forest", "seasons, leaves shed vs warm, very wet, most "
                                                                  "diverse"], s46(24, 27)),
          (["temperate grassland vs savanna", "cold winters, hot dry summers vs cool dry and hot rainy seasons, "
                                              "few trees"], s46(33)),
@@ -1638,7 +1637,7 @@ TABLES += [
                                "dolphins, pandas)"], s47(49)),
          (["Metapopulation", "a large population split into small isolated ones by habitat fragmentation"],
           s47(50)),
-         (["Source population", "stable or growing; birth rate likely above death rate"], s47(50)),
+         (["Source population", "stable or growing; birthrate likely above the death rate"], s47(50)),
          (["Sink population", "moved to a poorer habitat; births equal to or below deaths"], s47(50)),
          (["Landscape preservation", "save the connected ecosystems of an animal's whole range (grizzly); helps "
                                      "other wildlife too"], s47(52)),

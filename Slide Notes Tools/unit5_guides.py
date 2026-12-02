@@ -40,7 +40,8 @@ QUICK_GUIDE[44] = {
                 "Habitat is a place; a population is a group of organisms.",
             ]),
             {"check": [
-                ("All the trout in one stream this year are a ...?", "Population (44.1.3)."),
+                ("All the trout in one stream this year are a ...?",
+                 "Population: one species, in one place, at one time (44.1.3)."),
                 ("What does an ecosystem include that a community doesn't?",
                  "The physical environment, e.g. sunlight (44.1.3)."),
             ]},
@@ -68,6 +69,8 @@ QUICK_GUIDE[44] = {
                                         "uniform (nesting birds). Compare the spacing in each photo."},
             ("How fast a population can grow", [
                 "Births minus deaths per year is the **rate of natural increase (r)** (44.2.9).",
+                "Worked example: with 30 births and 10 deaths a year per 1,000 individuals, r = (30 − 10) / 1,000 "
+                "= 0.02, a growth rate of 2% (p. 816).",
                 "The highest r a population can reach is its **biotic potential** (44.2.9).",
                 "What sets it: how many offspring survive to reproduce, the competition within the population, "
                 "the age at and number of chances to reproduce, and disease and predators (44.2.9). The textbook "
@@ -112,11 +115,16 @@ QUICK_GUIDE[44] = {
             ]),
             {"check": [
                 ("Nesting seabirds evenly spaced, each defending its site: which distribution?",
-                 "Uniform (44.2.8)."),
-                ("Mice or rhinoceros: which has the higher biotic potential, and why?",
-                 "Mice: many young that mature fast (44.2.10)."),
-                ("Most of a species die very young. Which survivorship curve?", "Type III (44.2.13)."),
-                ("Which age structure shape shows a growing population?", "A pyramid (44.2.16)."),
+                 "Uniform: each pair defends its nesting site, which keeps the nests evenly spaced (44.2.8)."),
+                ("You compare a mouse and a rhinoceros. Which has the higher biotic potential, and why?",
+                 "The mouse: it has many young that mature fast, while the rhinoceros has one or two at a time "
+                 "(44.2.10)."),
+                ("You follow a cohort of mosquitoes and find that most die very young. Which survivorship curve is "
+                 "this?",
+                 "Type III: the curve drops steeply at the start, because most deaths come early (44.2.13–14)."),
+                ("Which age structure shape shows a growing population?",
+                 "A pyramid: its youngest group is the largest, so more people will enter the reproductive years "
+                 "than leave them (44.2.16, 44.6.39)."),
             ]},
         ],
         3: [
@@ -145,9 +153,9 @@ QUICK_GUIDE[44] = {
                 "R = 2.4, 10 individuals become about 63,000 in 10 generations: a J-shaped curve (44.3.20).",
                 "Analogy: exponential growth works like compound interest: the bigger the population, the more it "
                 "adds each generation. It breaks down because real populations run into limiting factors.",
-                "Why it can't last: wastes build up, the food runs out, and predation, parasites, disease and "
-                "competition increase as the population grows. In reality these limiting factors stop it "
-                "(44.3.19).",
+                "Why it can't last: more individuals → wastes build up and food runs short → predation, "
+                "parasites, disease and competition increase → growth slows. In reality these limiting factors "
+                "stop exponential growth (44.3.19).",
             ]),
             {"fig": (44, 20), "caption": "The J curve: nearly flat at first (lag phase), then shooting up. Check the "
                                          "table: each generation is 2.4 times the one before."},
@@ -160,6 +168,11 @@ QUICK_GUIDE[44] = {
                 "The level it settles at is the **carrying capacity (K)**: the largest number of individuals of a "
                 "species the environment can support (44.3.23).",
                 "Near K, resources become scarce, and competition and predation show up (44.3.23).",
+                "How the logistic equation does this: it multiplies the growth term rN by (K − N)/K, the unused "
+                "share of the carrying capacity. When N is small, (K − N)/K is close to 1, so growth is nearly "
+                "exponential; when N reaches K, it is 0, so growth stops (44.3.22; p. 821).",
+                "Why it matters: a fish population harvested for food grows fastest, with the highest birthrate, "
+                "in the exponential phase; overfished, it sinks back into the lag phase for years (p. 821).",
                 "K isn't fixed: it shifts with conditions such as the year's rainfall (44.3.23).",
             ]),
             {"fig": (44, 22), "caption": "The S curve of yeast growth: find the lag, the steep middle, the slowing "
@@ -173,10 +186,12 @@ QUICK_GUIDE[44] = {
                 "phase) and speeds up (44.3.19).",
             ]),
             {"check": [
-                ("A mayfly reproduces once and dies. Which pattern?", "Semelparity (44.3.17; p. 819)."),
+                ("A mayfly reproduces once and dies. Which pattern?",
+                 "Semelparity: one reproductive event in a lifetime (44.3.17; p. 819)."),
                 ("Name the four phases of logistic growth.",
                  "Lag, exponential growth, deceleration, stable equilibrium (44.3.21)."),
-                ("What happens to births and deaths at the carrying capacity?", "They are about equal (44.3.21)."),
+                ("What happens to births and deaths at the carrying capacity?",
+                 "They are about equal, so the population stops growing: the stable equilibrium phase (44.3.21)."),
             ]},
         ],
         4: [
@@ -194,9 +209,10 @@ QUICK_GUIDE[44] = {
                 "100 in the open, so a hawk catches a much larger share (44.4.28).",
                 "On a graph of percent mortality against density, density-independent factors give a flat line; "
                 "density-dependent factors give a rising line (44.4.26).",
-                "Boom and crash: 25 reindeer released on St. Paul Island, Alaska, with no predators, grew to "
-                "about 2,000, overgrazed their food and crashed to 8 by 1950. A boom followed by a crash is called "
-                "**irruptive (Malthusian) growth** (44.4.25; p. 821).",
+                "Boom and crash: 25 reindeer were released on St. Paul Island, Alaska, where they had no "
+                "predators. Chain: exponential growth to about 2,000 → overgrazing → the food runs out → a crash "
+                "to 8 by 1950. A boom followed by a crash is called **irruptive (Malthusian) growth** (44.4.25; "
+                "p. 821).",
             ]),
             {"fig": (44, 27), "caption": "Density-independent: the same flash flood drowns the same share of mice (60%) whether "
                                          "the field holds few (a) or many (b)."},
@@ -214,10 +230,13 @@ QUICK_GUIDE[44] = {
             ]),
             {"check": [
                 ("A flood kills 60% of a small and 60% of a large population. Which kind of factor?",
-                 "Density-independent (44.4.27)."),
-                ("Name three density-dependent factors.", "Competition, predation, parasitism (44.4.24)."),
+                 "Density-independent: the share killed doesn't change with density (44.4.27)."),
+                ("Name three density-dependent factors.",
+                 "Competition, predation and parasitism: each one hits a larger share of a crowded population "
+                 "(44.4.24)."),
                 ("What happened to the St. Paul Island reindeer?",
-                 "Exponential growth, overgrazing, then a crash (44.4.25)."),
+                 "With no predators they grew exponentially to about 2,000, overgrazed their food, and crashed to "
+                 "8 by 1950: irruptive growth (44.4.25; p. 821)."),
             ]},
         ],
         5: [
@@ -242,15 +261,20 @@ QUICK_GUIDE[44] = {
                 "population stays well below K. There, fast reproduction pays: the species are **r-strategists "
                 "(opportunistic species)** (44.5.32).",
                 "r-strategists: many offspring, small body, early maturity, short life span, little or no "
-                "parental care, good dispersers and colonizers. Examples: bacteria, some fungi, many insects, "
+                "parental care; they tend to be good dispersers and colonizers. Examples: bacteria, some fungi, many insects, "
                 "rodents, annual plants, dandelions (44.5.32, 44.5.34).",
-                "In stable, predictable places, density-dependent factors control the population, which stays "
-                "near K. There, competing well pays: the species are **K-strategists (equilibrium species)** "
+                "In stable, predictable places, density-dependent factors control the population, which tends to "
+                "stay near K. There, competing well pays: the species are **K-strategists (equilibrium species)** "
                 "(44.5.33).",
                 "K-strategists: few offspring, large body, late maturity, long life span, much parental care, "
-                "strong competitors. Examples: long-lived plants, birds of prey, large mammals, bears (44.5.33, "
+                "and they tend to be strong competitors. Examples: long-lived plants, birds of prey, large mammals, bears (44.5.33, "
                 "44.5.34).",
                 "Most species fall somewhere between the two extremes (44.5.34).",
+                "Pattern: the less predictable the environment, the more a species relies on many small offspring "
+                "that mostly die young; the more stable it is, the more it invests in a few that mostly survive "
+                "(44.5.32–34).",
+                "Link to survivorship: r-strategists' young mostly die before reproducing, the Type III pattern; "
+                "K-strategists' young mostly survive, closer to Type I (44.2.13, 44.5.34).",
             ]),
             {"fig": (44, 34), "caption": "r- vs K-strategists compared trait by trait: dandelions (r) and bears (K). "
                                          "Read across each row."},
@@ -262,9 +286,10 @@ QUICK_GUIDE[44] = {
             ]),
             {"check": [
                 ("Small body, early maturity, many young, no care: which strategy? Give an example.",
-                 "r-strategist (opportunistic); dandelions, insects, rodents (44.5.32, 44.5.34)."),
+                 "r-strategist (opportunistic species), the strategy of unstable environments: dandelions, "
+                 "insects, rodents (44.5.32, 44.5.34)."),
                 ("What controls population size in K-selected populations?",
-                 "Density-dependent factors; the size stays near K (44.5.33)."),
+                 "Density-dependent factors; the size tends to stay near K (44.5.33)."),
                 ("Name a frog or toad that cares for its young.",
                  "Mouth-brooding frog, poison arrow frog or midwife toad (44.5.30)."),
             ]},
@@ -285,9 +310,10 @@ QUICK_GUIDE[44] = {
             ("More- and less-developed countries", [
                 "**More-developed countries (MDCs)**: North America, Europe, Japan, Australia. Slow growth and a "
                 "high standard of living (44.6.36).",
-                "They went through a **demographic transition**: first the death rate fell, then the birthrate, "
-                "so growth stabilized (44.6.36). Why: modern medicine and better living conditions cut deaths, "
-                "and births fell soon after (p. 826).",
+                "They went through a **demographic transition**, a fall in the death rate followed by a fall in "
+                "the birthrate. Chain: modern medicine and better living conditions → the death rate falls → the "
+                "population grows fast (the MDCs doubled between 1850 and 1950) → shortly after, the birthrate "
+                "falls → growth slows, now about 0.3% a year (44.6.36; p. 826).",
                 "An exception: U.S. growth hasn't stopped, at 0.72% a year plus many immigrants (p. 826).",
                 "**Less-developed countries (LDCs)**: Latin America, Africa, Asia. Rapid growth and a low standard "
                 "of living (44.6.37).",
@@ -329,11 +355,13 @@ QUICK_GUIDE[44] = {
             ]),
             {"check": [
                 ("Give the two steps of a demographic transition, in order.",
-                 "The death rate falls, then the birthrate falls (44.6.36)."),
+                 "First the death rate falls (modern medicine, better living conditions), then the birthrate falls "
+                 "(44.6.36; p. 826)."),
                 ("Why will most LDCs keep growing after reaching replacement reproduction?",
                  "Their youthful age structure: more young women entering the reproductive years (44.6.39)."),
                 ("Which kind of overpopulation is more obvious in MDCs?",
-                 "Overpopulation from increased resource consumption (44.6.41)."),
+                 "Overpopulation from increased resource consumption: fewer people, but each uses far more "
+                 "(44.6.41–42)."),
             ]},
         ],
         7: [
@@ -381,9 +409,10 @@ QUICK_GUIDE[44] = {
                 "Most fresh water goes to industry and agriculture; about 60% worldwide irrigates crops (44.7.55).",
                 "Dams increase supply but lose water to evaporation and seepage, make the river saltier "
                 "downstream, fill up with sediment, and harm wildlife up- and downstream (44.7.55).",
-                "**Aquifers**, underground reservoirs, are pumped faster than they refill. As the soil dries, the "
-                "ground settles: **land subsidence**. In California's San Joaquin valley, over 13,000 km² sank at "
-                "least 30 cm (44.7.56).",
+                "**Aquifers** are underground reservoirs. Pumping them dries out the soil, and the ground "
+                "settles: **land subsidence**. Chain: pumping → the soil dries out → the ground sinks → canals, "
+                "buildings and underground pipes are damaged. In California's San Joaquin valley, over 13,000 km² "
+                "sank at least 30 cm (44.7.56).",
                 "Solutions: drought- and salt-tolerant crops; **drip irrigation**, which saves about 50% more "
                 "water but is used on under 1% of irrigated land; reusing water; dual-flush toilets (44.7.57).",
             ]),
@@ -424,7 +453,8 @@ QUICK_GUIDE[44] = {
                 ("What is land subsidence, and what causes it?",
                  "The ground sinking as the soil dries out, from pumping aquifers (44.7.56)."),
                 ("Which farming method uses natural predators instead of synthetic pesticides?",
-                 "Organic farming with integrated pest management (44.7.59)."),
+                 "Organic farming: its integrated pest management lets natural predators keep the pests down "
+                 "(biocontrol) (44.7.59)."),
             ]},
         ],
     },
@@ -501,8 +531,7 @@ QUICK_GUIDE[45] = {
                 "One organism, the **predator**, feeding on another, the **prey**, is **predation**. Parasitism "
                 "counts as a type of predation (45.1.12).",
                 "Common mistake: picturing predation as just a lion killing a zebra. On the slides, parasitism "
-                "counts as predation too, and the prey can be a plant, like the prickly-pear cactus eaten by moth "
-                "caterpillars (45.1.12).",
+                "counts as predation too, and the prey can be a plant (the prickly-pear cactus below) (45.1.12).",
                 "**Parasitoids** lay their eggs inside a host; the larvae feed on it and sometimes kill it "
                 "(45.1.12; p. 839).",
                 "It's a two-way street: predators can lower prey density, and prey numbers affect predator "
@@ -512,6 +541,8 @@ QUICK_GUIDE[45] = {
                 "capacity dropped once its food supply shrank (45.1.12; p. 839).",
                 "Predator and prey numbers may cycle, with the predator peak lagging slightly behind the prey "
                 "peak. Example: snowshoe hares and Canada lynx (45.1.13, 45.1.14).",
+                "Chain: hares increase → with more food, the lynx increase a little later → the hares decline → "
+                "the lynx decline → the hares recover (45.1.13–14).",
                 "The lynx isn't the only cause: the hare cycle comes from three levels interacting, the "
                 "predators, the hares and the plants they eat (45.1.13; p. 841).",
             ]),
@@ -551,7 +582,7 @@ QUICK_GUIDE[45] = {
                 "outside, as **ectoparasites** (leeches) (45.1.21).",
                 "**Commensalism**: one benefits, the other is unaffected. Clownfish shelter among sea anemones' "
                 "tentacles (45.1.23).",
-                "Many supposed examples turn out to be mutualism or parasitism. Cattle egrets eat the prey that "
+                "Many supposed examples may turn out to be mutualism or parasitism. Cattle egrets eat the prey that "
                 "cattle flush out of the grass (commensalism), and also remove the cattle's ectoparasites "
                 "(mutualism) (45.1.23, 45.1.24).",
                 "**Mutualism**: both benefit, though not always equally. Examples: bacteria in the human "
@@ -560,6 +591,8 @@ QUICK_GUIDE[45] = {
                 "pine (45.1.26).",
                 "Plants and pollinators show **coevolution**: two species changing over time in response to each "
                 "other (45.1.25).",
+                "Pattern: in each symbiosis one species benefits; the three types differ in what happens to the "
+                "other: harmed (parasitism), unaffected (commensalism) or benefited too (mutualism) (45.1.20).",
                 "**Cleaning symbiosis**: small fish, shrimp or birds eat the parasites of larger animals, like a "
                 "cleaner wrasse in a sweetlip's mouth. Whether it is mutualism is still being questioned "
                 "(45.1.25, 45.1.27; p. 844).",
@@ -588,15 +621,20 @@ QUICK_GUIDE[45] = {
             ]),
             {"check": [
                 ("Two Paramecium species can't coexist on the same food. Which principle?",
-                 "Competitive exclusion (45.1.7–8)."),
+                 "Competitive exclusion: two species can't occupy the same niche at the same time indefinitely, so "
+                 "one dies out (45.1.7–8)."),
                 ("Galápagos finches have more different beaks where they live together. What is this called?",
-                 "Character displacement (45.1.8–9)."),
-                ("A harmless kingsnake looks like a venomous coral snake. Which mimicry?", "Batesian (45.1.17)."),
-                ("Clownfish and sea anemones: which symbiosis?", "Commensalism (45.1.23)."),
+                 "Character displacement: where the species live together, their beaks diverge, so each eats seeds "
+                 "of a different size (45.1.8–9)."),
+                ("A harmless kingsnake looks like a venomous coral snake. Which mimicry?",
+                 "Batesian: a harmless mimic copies a dangerous model, and predators that learned to avoid the "
+                 "model avoid the mimic too (45.1.17; p. 842)."),
+                ("Clownfish and sea anemones: which symbiosis?",
+                 "Commensalism: the clownfish gets shelter, and the anemone is unaffected (45.1.23)."),
                 ("What is the difference between the fundamental and the realized niche?",
                  "Fundamental: all the conditions a species could live in with no competitors or predators; realized: where it actually lives, with them present. The fundamental niche tends to be larger (45.1.6)."),
                 ("A bumblebee and a yellow jacket look alike, and both sting. Which mimicry?",
-                 "Müllerian (45.1.17–18)."),
+                 "Müllerian: both share the defense, so one warning look protects both (45.1.17–18)."),
                 ("Cattle egrets eat the insects cattle flush out, and also remove the cattle's ectoparasites. Commensalism or mutualism?",
                  "The feeding alone would be commensalism; removing the ectoparasites makes it mutualism (45.1.23–24)."),
                 ("Why do snowshoe hare and lynx numbers cycle?",
@@ -611,11 +649,12 @@ QUICK_GUIDE[45] = {
                 "(45.2.28).",
                 "**Primary succession** starts where there is no soil: wind, water and other abiotic factors "
                 "form soil from exposed rock (45.2.28).",
-                "Example: as glaciers retreated at Glacier Bay, Alaska, lichens and mosses invaded the bare rock; "
-                "small bushes grew in the new soil; fast-growing alder trees added nutrients; then a spruce and "
-                "hemlock forest grew (45.2.29).",
-                "**Secondary succession** follows a disturbance on existing soil: grasses, then shrubs, then a mix "
-                "of shrubs and trees (45.2.28, 45.2.30).",
+                "Example, as glaciers retreated at Glacier Bay, Alaska: lichens and mosses invade the bare rock → "
+                "small bushes grow in the new soil → fast-growing alder trees add nutrients → a spruce and "
+                "hemlock forest grows (45.2.29).",
+                "**Secondary succession** follows a disturbance on existing soil: grasses → low shrubs → high "
+                "shrubs → a mix of shrubs and trees → low trees → high trees → a climax community (45.2.28, "
+                "45.2.30).",
                 "The first producers to move into an area are **pioneer species**, like the lichens and mosses on "
                 "bare rock (45.2.28, 45.2.29).",
             ]),
@@ -642,12 +681,18 @@ QUICK_GUIDE[45] = {
                 "tolerance (different plants colonize at the same time; chance decides).",
             ]),
             {"check": [
-                ("Lichens on rock left by a glacier: which kind of succession, and what are the lichens called?",
-                 "Primary succession; pioneer species (45.2.28–29)."),
-                ("Which model says each stage paves the way for the next?", "Facilitation (45.2.31)."),
-                ("Which model says chance decides which seeds arrive first?", "Tolerance (45.2.32)."),
-                ("Grasses, then shrubs, then trees on soil left after a disturbance: which kind of succession?",
-                 "Secondary succession (45.2.28, 45.2.30)."),
+                ("You find lichens growing on bare rock left by a retreating glacier. Which kind of succession is "
+                 "this, and what are the lichens called?",
+                 "Primary succession, because there is no soil yet; the lichens are pioneer species, the first "
+                 "producers to move in (45.2.28–29)."),
+                ("Which model says each stage paves the way for the next?",
+                 "Facilitation: each stage makes it easier for the next stage's organisms to move in (45.2.31)."),
+                ("Which model says chance decides which seeds arrive first?",
+                 "Tolerance: different plants colonize at the same time, and chance decides which seeds arrive "
+                 "first (45.2.32)."),
+                ("You watch an abandoned farm field fill with grasses, then shrubs, then trees. Which kind of "
+                 "succession is this?",
+                 "Secondary succession: the soil was already there (45.2.28, 45.2.30)."),
             ]},
         ],
         3: [
@@ -684,6 +729,8 @@ QUICK_GUIDE[45] = {
                 "Example: only about 10% of the food energy a herbivore takes in passes on to carnivores. Much "
                 "goes to detritus feeders, and much is used in cellular respiration and lost as heat (45.3.43).",
                 "In the end, all the energy dissipates into the environment as heat (45.3.40, 45.3.41).",
+                "Chain: sunlight → producers (photosynthesis) → herbivores → carnivores, with energy lost as heat "
+                "at every step (45.3.40–41).",
                 "Analogy: energy is like fuel burned on a trip, used once; chemicals are like returnable bottles, "
                 "used again and again. It breaks down because chemicals change form as they cycle (CO₂ into "
                 "sugar and back).",
@@ -698,8 +745,8 @@ QUICK_GUIDE[45] = {
                 "A **grazing food web** starts with a producer: oak leaves eaten by insects, rabbits and deer; nuts "
                 "eaten by birds, chipmunks and mice, which are omnivores because they also eat caterpillars "
                 "(45.3.44, 45.3.45).",
-                "A **detrital food web** starts with detritus: eaten by earthworms, which are eaten by carnivorous "
-                "invertebrates, which shrews or salamanders eat (45.3.46).",
+                "A **detrital food web** starts with detritus: detritus → earthworms → carnivorous invertebrates "
+                "→ shrews or salamanders (45.3.46).",
                 "The two webs are joined, because detrital-web animals become food for aboveground carnivores. "
                 "In a forest, more energy may flow through the detrital web than the grazing web (45.3.46).",
                 "A single path of energy flow is a **food chain**. A **trophic level** is a feeding level: all the "
@@ -740,25 +787,30 @@ QUICK_GUIDE[45] = {
             {"fig": (45, 55), "caption": "The model for chemical cycling: reservoirs, exchange pools and the biotic "
                                          "community; the purple arrows are human activities."},
             ("The four cycles", [
-                "**Water cycle**: water evaporates, condenses as it rises and cools, and falls as precipitation; "
-                "on land it enters the ground, surface waters or aquifers, and eventually returns to the ocean "
-                "(45.3.56). Plants add water vapor by transpiration (45.3.57).",
+                "**Water cycle**: water evaporates → it rises, cools and condenses → it falls as precipitation → "
+                "on land it soaks into the ground or runs into surface waters and aquifers → it returns to the "
+                "ocean (45.3.56). Plants add water vapor by transpiration (45.3.57).",
                 "The amount of a substance moving from one part of the environment to another in a set time is "
                 "its **transfer rate** (45.3.56).",
                 "**Carbon cycle**: CO₂ in the atmosphere is the exchange pool. Photosynthesis takes it in; "
                 "respiration returns it. In water, CO₂ forms bicarbonate ions, in balance with the CO₂ in the "
                 "air (45.3.58, 45.3.59).",
                 "Burning fossil fuels and forests has raised atmospheric CO₂ every year (45.3.58, 45.3.59).",
-                "**Phosphorus cycle**: it has no atmospheric part. Geologic uplift brings phosphorus from ocean "
-                "sediments onto land; rocks weather and release phosphate ions into the soil; plants take them "
-                "up; animals eat the plants; death and decay return phosphate to the soil (45.3.61, 45.3.62).",
+                "**Phosphorus cycle**: it has no atmospheric part. Chain: geologic uplift brings ocean sediments "
+                "onto land → rocks weather and release phosphate ions into the soil → plants take them up → "
+                "animals eat the plants → death and decay return phosphate to the soil (45.3.61, 45.3.62).",
                 "Some phosphate runs off into water. Too much causes **eutrophication**, overenrichment of "
                 "waterways (45.3.61).",
-                "**Nitrogen cycle**: bacteria fix atmospheric N₂ into ammonium (NH₄⁺) that plants can use; some "
-                "live in nodules on legume roots. That is **nitrogen fixation** (45.3.63).",
+                "**Nitrogen cycle**, first the forms of nitrogen: nitrogen gas (N₂) makes up about 78% of the air, but "
+                "plants can't use it; they use ammonium (NH₄⁺) and nitrates (NO₃⁻) (45.3.63; p. 855).",
+                "Bacteria fix the air's N₂ into ammonium; some live in nodules on legume roots. That is "
+                "**nitrogen fixation** (45.3.63).",
                 "Making nitrates, which plants also use, is **nitrification**. Plants taking up ammonium and "
                 "nitrates to make proteins and nucleic acids is **assimilation**. Turning nitrate back into "
                 "nitrogen gas is **denitrification** (45.3.63, 45.3.64).",
+                "Chain: N₂ in the air → (nitrogen fixation, by bacteria) ammonium → (nitrification) nitrates → "
+                "(assimilation) plant proteins → animals → (decomposers) ammonium again; denitrification returns "
+                "nitrates to the air as N₂ (45.3.63–64).",
                 "**Acid deposition**: nitrogen oxides and sulfur dioxide from burning fossil fuels combine with "
                 "water vapor into acids. They kill trees, harm lakes and forests, reduce crop yields and corrode "
                 "marble, metal and stonework (45.3.65).",
@@ -778,8 +830,9 @@ QUICK_GUIDE[45] = {
                 "Gases such as carbon dioxide, nitrous oxide and methane let sunlight through but hinder the "
                 "escape of infrared rays (heat) back into space, trapping heat: the **greenhouse effect**. It "
                 "leads to **global warming** and climate change (45.3.60; p. 854).",
-                "If Earth's temperature rises: polar regions warm the most, glaciers melt, the sea level rises, "
-                "and seawater floods coastal farmland (45.3.60).",
+                "Chain: burning fossil fuels and forests → more CO₂ in the air → more heat kept in → Earth warms, "
+                "the polar regions most → glaciers melt → the sea level rises → seawater floods coastal farmland "
+                "(45.3.59–60).",
             ]),
             ("Traps", [
                 "Energy flows (one way, lost as heat); chemicals cycle. Energy is not recycled.",
@@ -796,19 +849,25 @@ QUICK_GUIDE[45] = {
                 "be inverted (45.3.51).",
             ]),
             {"check": [
-                ("What share of one trophic level's energy is available to the next?", "About 10% (45.3.49)."),
+                ("What share of one trophic level's energy is available to the next?",
+                 "About 10%: the rest is used by the organisms themselves, mostly lost as heat, or goes to "
+                 "detritus (45.3.43, 45.3.49)."),
                 ("Bacteria at deep-sea vents make food from inorganic compounds. What are they?",
-                 "Chemoautotrophs (45.3.34)."),
-                ("Which process returns nitrogen to the atmosphere?", "Denitrification (45.3.63)."),
+                 "Chemoautotrophs: producers that get their energy by oxidizing inorganic compounds instead of "
+                 "using light (45.3.34)."),
+                ("Which process returns nitrogen to the atmosphere?",
+                 "Denitrification: bacteria turn nitrates back into nitrogen gas (45.3.63–64)."),
                 ("Name a reservoir and an exchange pool of carbon.",
                  "Reservoir: calcium carbonate shells or fossil fuels; exchange pool: the atmosphere "
                  "(45.3.54–55)."),
                 ("Why can a pyramid of biomass be inverted in water?",
                  "The zooplankton can outweigh the phytoplankton they eat, because the algae are eaten so fast (45.3.51–52)."),
                 ("Which cycle has no atmospheric part?",
-                 "The phosphorus cycle (45.3.61–62)."),
+                 "The phosphorus cycle: phosphate moves from rock to soil, organisms and water, and back to rock "
+                 "through sediments, with no stage in the air (45.3.61–62)."),
                 ("Earthworms eating dead leaves on a forest floor belong to which food web?",
-                 "The detrital food web (45.3.46)."),
+                 "The detrital food web: it starts with detritus (the dead leaves), not with a living producer "
+                 "(45.3.46)."),
             ]},
         ],
         4: [
@@ -844,7 +903,8 @@ QUICK_GUIDE[45] = {
             {"check": [
                 ("Name three greenhouse gases and a source of each.",
                  "CO₂ (fossil fuels), methane (livestock, landfills), nitrous oxide (agriculture) (45.4.67)."),
-                ("Which greenhouse gases also destroy the ozone layer?", "CFCs (45.4.67)."),
+                ("Which greenhouse gases also destroy the ozone layer?",
+                 "CFCs: synthetic industrial compounds that trap heat and also destroy the ozone layer (45.4.67)."),
                 ("Why does burning fossil fuels upset the carbon balance when respiration doesn't?",
                  "Respiration and decomposition release CO₂ without upsetting the balance; fossil fuels add more than Earth's natural cycles can recycle (45.4.67)."),
             ]},
@@ -897,8 +957,9 @@ QUICK_GUIDE[46] = {
                 "At about 60° N and S, air rises and cools again: a low-pressure zone with high rainfall, which "
                 "supports the great temperate forests (46.1.5).",
                 "The poles are high-pressure areas with little precipitation (46.1.5).",
-                "Rule of thumb: ascending moist air cools and loses its moisture as rain; descending dry air warms and "
-                "holds its moisture, so the land under it stays dry (46.1.9).",
+                "Chain: the sun heats the equator most → warm, moist air rises → it cools and drops its rain → "
+                "the dry air moves toward the poles and sinks near 30° → it warms and takes up moisture: deserts "
+                "(46.1.4–5, 46.1.9).",
             ]),
             ("Global winds", [
                 "Because Earth rotates, winds bend: clockwise in the Northern Hemisphere, counterclockwise in the "
@@ -914,10 +975,10 @@ QUICK_GUIDE[46] = {
             {"fig": (46, 9), "caption": "Global wind circulation: match each wind belt (doldrums, trade winds, "
                                         "westerlies) to its latitudes, and see where air rises and sinks."},
             ("Mountains and water", [
-                "A coastal mountain range: wind from the sea rises up the **windward side**, cools and drops its "
-                "rain (46.1.10).",
-                "On the far, interior side, the **leeward side**, the air descends and takes up moisture: dry, "
-                "clear weather with little rain. That dry area is the **rain shadow** (46.1.10, 46.1.11).",
+                "At a coastal mountain range: wind from the sea rises up the **windward side** → it "
+                "cools and drops its rain → the air descends the far, interior **leeward side** → it absorbs "
+                "moisture → dry, clear weather with little rain. That dry area is the **rain shadow** (46.1.10, "
+                "46.1.11).",
                 "Analogy: the rising air is wrung out like a sponge on the windward side, so little water is left "
                 "for the leeward side. It breaks down because the descending air also warms and takes up "
                 "moisture, which a sponge can't do.",
@@ -925,9 +986,9 @@ QUICK_GUIDE[46] = {
                 "slowly (46.1.12).",
                 "By day the land warms faster, its air rises, and a cool **sea breeze** blows in; at night the "
                 "breeze blows from the land toward the sea (46.1.12).",
-                "**Monsoon climate** (India, southern Asia): the land heats faster than the ocean, warm air rises "
-                "over the land, and cooler, wet ocean air replaces it. Rising, it drops its moisture as the "
-                "monsoon rains (46.1.13).",
+                "**Monsoon climate** (India, southern Asia): the land heats faster than the ocean → warm air "
+                "rises over the land → cooler, wet ocean air flows in to replace it → that air rises and drops "
+                "its moisture as the monsoon rains (46.1.13).",
                 "The **lake effect** is similar: cold winter winds warm up and pick up moisture over the Great "
                 "Lakes, then drop it as heavy snow, as in Buffalo, New York (46.1.13).",
             ]),
@@ -942,14 +1003,18 @@ QUICK_GUIDE[46] = {
             {"check": [
                 ("Why are the major deserts near 30° N and S?",
                  "Dry air sinks and warms there: high pressure, low rainfall (46.1.5)."),
-                ("Which side of a coastal mountain range is in the rain shadow?", "The leeward side (46.1.10)."),
-                ("What causes the seasons?", "The tilt of Earth's axis as it orbits the sun (46.1.4)."),
+                ("Which side of a coastal mountain range is in the rain shadow?",
+                 "The leeward side: the air dropped its rain on the windward side, and as it descends it absorbs "
+                 "moisture (46.1.10)."),
+                ("What causes the seasons?",
+                 "The tilt of Earth's axis: as Earth orbits the sun, first one hemisphere, then the other, tilts "
+                 "toward the sun (46.1.4, 46.1.8)."),
                 ("Calm winds at the equator are the ...?", "Doldrums (46.1.7)."),
                 ("Why does the Pacific Northwest have wet evergreen forests?",
                  "The prevailing westerlies bring moist air to the west coast (46.1.7)."),
                 ("What causes India's monsoon rains?",
                  "The land heats faster than the ocean; warm air rises over the land and wet ocean air replaces it, dropping its moisture as it rises (46.1.13)."),
-                ("Why does Buffalo, New York, get heavy snow?",
+                ("You move to Buffalo, New York, and the winters bury you in snow. Why?",
                  "The lake effect: cold winds pick up moisture over the Great Lakes and drop it as snow (46.1.13)."),
             ]},
         ],
@@ -961,12 +1026,14 @@ QUICK_GUIDE[46] = {
                 "**biome** (46.2.14).",
                 "Biomes are spread in a clear pattern, set mainly by climate (temperature and rainfall). Latitude "
                 "(distance from the equator) and altitude (height) change the temperature (46.2.14, 46.2.15).",
-                "From the equator to the North Pole: tropical rain forest, temperate deciduous forest, coniferous "
+                "From the equator to the North Pole the order is generally: tropical rain forest, temperate deciduous forest, coniferous "
                 "forest, tundra (46.2.14).",
                 "The same sequence appears going up a mountain. There the coniferous forest is a **montane "
                 "coniferous forest**, and the tundra near the peak is **alpine tundra** (46.2.14, 46.2.17).",
                 "Rainfall matters too, which is one reason grasslands, not forests, sometimes grow at the base of "
                 "mountains (46.2.17).",
+                "Pattern: temperature sets the band (tropical, temperate, cold); within a band, rainfall decides "
+                "forest, grassland or desert, with desert where the rain is least (46.2.15; p. 881).",
             ]),
             {"fig": (46, 16), "caption": "World map of the biomes: find the deserts in bands near 30° N and S and the tropical "
                                          "rain forests around the equator."},
@@ -1017,7 +1084,7 @@ QUICK_GUIDE[46] = {
                 "the richest land biome, with about half of Earth's biodiversity (46.2.27).",
                 "Three levels (forest floor, understory, canopy); most animals live in the trees, and insects "
                 "abound (46.2.27, 46.2.29).",
-                "**Epiphytes** grow on other plants but have their own roots, which take moisture and minerals "
+                "**Epiphytes** grow on other plants but usually have their own roots, which take moisture and minerals "
                 "from the air: bromeliads, orchids, ferns. **Lianas** are woody vines that climb into the canopy "
                 "(46.2.27, 46.2.29).",
                 "Paradox: the forest is lush, yet its soil is poor, because nutrients are recycled so fast (46.2.28).",
@@ -1031,7 +1098,7 @@ QUICK_GUIDE[46] = {
             {"fig": (46, 30), "caption": "Tropical rain forest: its map around the equator (a), an epiphyte growing on a broadleaf "
                                          "evergreen (b) and a jaguar (c)."},
             ("Shrubland, grassland and desert", [
-                "**Shrubland**: dry summers and wet winters. Shrubs are woody but shorter than trees, with no "
+                "**Shrubland** tends to have dry summers and wet winters. Shrubs are woody but shorter than trees, with no "
                 "large central trunk; their small, thick, waxy evergreen leaves hold moisture (46.2.31).",
                 "California's dense shrubland is the **chaparral**. It burns easily: many seeds need fire's heat "
                 "to germinate, and other shrubs sprout from the roots after a fire. Animals: mule deer, rodents, "
@@ -1074,14 +1141,17 @@ QUICK_GUIDE[46] = {
                 ("Why are there no trees in the tundra?",
                  "Short growing season, and roots can't get through the permafrost (46.2.18)."),
                 ("Why is tropical rain forest soil poor?",
-                 "Nutrients are recycled rapidly into the plants (46.2.28)."),
-                ("Plants that grow on trees but take water from the air?", "Epiphytes (46.2.27)."),
+                 "Nutrients are recycled so fast into the plants that little stays in the soil (46.2.28)."),
+                ("Plants that grow on trees but take water from the air?",
+                 "Epiphytes: they grow on other plants without parasitizing them, and their roots take moisture "
+                 "and minerals from the air (46.2.27, 46.2.29)."),
                 ("Going up a mountain, what takes the place of the taiga and of the arctic tundra?",
                  "Montane coniferous forest and alpine tundra (46.2.14, 46.2.17)."),
                 ("Which biome burns easily, with seeds that need fire's heat to germinate?",
                  "Shrubland, such as California's chaparral (46.2.31)."),
                 ("Prairie or savanna: which has scattered trees such as acacias and a hot rainy season?",
-                 "Savanna (46.2.33, 46.2.35)."),
+                 "Savanna: a grassland with few trees and a hot rainy season; a prairie has cold winters and hot, "
+                 "dry summers (46.2.33, 46.2.35)."),
                 ("What is laterite, and why does it matter?",
                  "Reddish rain-forest soil with iron and aluminum oxides; once the trees are cleared it bakes brick-hard and can't support crops (46.2.28)."),
             ]},
@@ -1110,8 +1180,8 @@ QUICK_GUIDE[46] = {
                 "productivity: lots of algae (46.3.41, 46.3.42).",
                 "A body of water getting a large input of nutrients in a short time undergoes **eutrophication** "
                 "(46.3.41).",
-                "Why eutrophic lakes suffocate fish: the many algae and plants feed many decomposers, which use up "
-                "much of the oxygen (46.3.42).",
+                "Why eutrophic lakes suffocate fish: many nutrients → many algae and plants → many decomposers → "
+                "the oxygen is used up → little is left for fishes (46.3.42).",
                 "In summer a deep temperate lake has three layers: the warm surface **epilimnion** (with oxygen-"
                 "releasing phytoplankton), the cooler middle **thermocline**, and the cold bottom **hypolimnion**, "
                 "where detritus collects and decomposition uses up oxygen but releases nutrients (46.3.43).",
@@ -1120,8 +1190,9 @@ QUICK_GUIDE[46] = {
                 "the same water, separated by temperature, so the layers mix once the temperatures even out (the "
                 "overturns).",
                 "By late summer the epilimnion runs short of nutrients and the hypolimnion of oxygen (46.3.43).",
-                "**Fall overturn**: the surface water cools below the bottom water's temperature, sinks, and the "
-                "deep water rises, until the lake is one temperature (46.3.44).",
+                "**Fall overturn**: the surface water cools below the bottom water's temperature → being denser "
+                "now, it sinks and the deep water rises → the lake mixes until it is one temperature "
+                "(46.3.43–44).",
                 "**Spring overturn**: as the ice melts, the cool surface water sinks below the warmer bottom water "
                 "(46.3.44).",
                 "Why overturn matters: the water circulates through the whole lake, carrying oxygen down to the deep "
@@ -1165,10 +1236,10 @@ QUICK_GUIDE[46] = {
             {"fig": (46, 52), "caption": "Estuary habitats: a mudflat with a flock of birds (a), a mangrove swamp (b) and a rocky "
                                          "shore with sea stars (c)."},
             ("The ocean", [
-                "**Coral reefs** grow in shallow, warm, tropical water, built by stony corals with limestone "
+                "**Coral reefs** are found mostly in shallow, warm, tropical water, built by stony corals with limestone "
                 "skeletons (46.3.53).",
                 "Corals host microscopic algae, **zooxanthellae**: the corals feed at night and the algae "
-                "photosynthesize by day, a mutualism. That is why reefs need shallow, sunlit water (46.3.53).",
+                "photosynthesize by day, a mutualism. The algae need sunlight, which is why reefs typically develop in shallow, sunlit water (46.3.53).",
                 "The open-ocean waters are the **pelagic zones**, most of the ocean's volume (46.3.54).",
                 "The sunlit **epipelagic zone** lacks the inorganic nutrients of coastal waters, so it has less "
                 "phytoplankton than they do, but it supports the most life of the three pelagic zones (46.3.54; "
@@ -1193,8 +1264,8 @@ QUICK_GUIDE[46] = {
                 "The cold **Humboldt Current** flows north along South America's west coast (46.3.57).",
                 "**Upwelling**: cold offshore winds make cold, nutrient-rich water rise and replace the warm, "
                 "nutrient-poor surface water (46.3.57; p. 880–881).",
-                "When the Humboldt Current is warmer than usual, upwelling stops, fisheries decline and climate "
-                "changes around the world: the **El Niño–Southern Oscillation** (46.3.57).",
+                "**El Niño–Southern Oscillation**: the Humboldt Current is warmer than usual → upwelling stops → "
+                "fisheries decline, and climate changes around the world (46.3.57).",
             ]),
             {"fig": (46, 58), "caption": "Ocean currents: warm ones in red, cold in blue. Find the Gulf Stream and "
                                          "the Humboldt Current."},
@@ -1212,16 +1283,18 @@ QUICK_GUIDE[46] = {
                  "The water circulates through the whole lake, so oxygen goes down and nutrients come up (46.3.44–45; "
                  "textbook p. 876)."),
                 ("Why are estuaries called the nursery of the sea?",
-                 "Nearly two-thirds of marine fishes and shellfish develop there (46.3.50)."),
+                 "The sea keeps the river's nutrients from escaping quickly, so the water is rich, and nearly "
+                 "two-thirds of marine fishes and shellfish develop there (46.3.50)."),
                 ("What do corals and zooxanthellae trade?",
                  "The corals give the algae a home; the algae photosynthesize by day while the corals feed at night "
                  "(mutualism) (46.3.53)."),
                 ("How can life exist at hydrothermal vents without light?",
                  "Chemoautotrophs use hydrogen sulfide's energy (chemosynthesis) (46.3.55)."),
-                ("A clear lake with little organic matter and low productivity is ...?",
-                 "Oligotrophic (46.3.41–42)."),
+                ("You visit a clear lake with little organic matter and few algae. What kind of lake is it?",
+                 "Oligotrophic: few nutrients, so low productivity and clear water (46.3.41–42)."),
                 ("In which lake zone do plankton and small fishes live?",
-                 "The limnetic zone, the sunlit open water (46.3.46–47)."),
+                 "The limnetic zone, the sunlit open water, where the phytoplankton can photosynthesize "
+                 "(46.3.46–47)."),
                 ("What is upwelling, and what stops it?",
                  "Cold, nutrient-rich water rising to replace warm, nutrient-poor surface water; it stops when the Humboldt Current is warmer than usual (El Niño) (46.3.57)."),
             ]},
@@ -1293,9 +1366,9 @@ QUICK_GUIDE[47] = {
                 "**Community diversity** depends on how the species of a community interact. An effective "
                 "approach is to conserve the species that play a critical role; saving an entire community can "
                 "save many species (47.1.13).",
-                "Example: opossum shrimp were added to Flathead Lake, Montana, as food for the salmon. Instead "
-                "they competed with the salmon for zooplankton, and the salmon, then the bald eagles and bears "
-                "that ate them, declined (47.1.15).",
+                "Example, at Flathead Lake, Montana: opossum shrimp were added as food for the salmon → instead "
+                "the shrimp competed with the salmon for zooplankton → the salmon declined → so did the bald "
+                "eagles and bears that eat them (47.1.15).",
                 "A group of interacting ecosystems (mountains, rivers, grasslands) is a **landscape**; "
                 "**landscape diversity** is biodiversity at that level (47.1.14).",
                 "Breaking a landscape into separate patches is **fragmentation**. It cuts reproduction and food "
@@ -1321,12 +1394,14 @@ QUICK_GUIDE[47] = {
             {"check": [
                 ("What are the three levels of biodiversity?",
                  "Genetic, community and landscape diversity (47.1.11)."),
-                ("Why is a small, isolated population at risk?", "Limited genetic diversity (47.1.12)."),
+                ("Why is a small, isolated population at risk?",
+                 "Its limited genetic diversity makes it less likely that some individuals can survive a change "
+                 "(47.1.12)."),
                 ("What went wrong at Flathead Lake?",
                  "The introduced opossum shrimp competed with the salmon; salmon, eagles and bears declined "
                  "(47.1.15)."),
                 ("A species likely to become endangered in the near future is ...?",
-                 "Threatened (47.1.9)."),
+                 "Threatened; an endangered species is in peril of immediate extinction now (47.1.9)."),
                 ("Where is biodiversity highest?",
                  "In the tropics; it declines toward the poles (47.1.16)."),
             ]},
@@ -1375,8 +1450,9 @@ QUICK_GUIDE[47] = {
                 "ecosystems are less bountiful than they once were (47.2.28).",
                 "Climate: locally, shade trees cut the need for fans and air conditioning; well-placed ones can lower a "
                 "home's energy bills 10–20%. Globally, forests take in CO₂ (47.2.29).",
-                "Why losing forests changes the climate: fewer trees take up less CO₂ and give off less oxygen, "
-                "which changes how much solar radiation Earth's surface retains (47.2.29).",
+                "Why losing forests changes the climate: fewer trees → less CO₂ taken up and less oxygen given "
+                "off → the air's gases change → Earth's surface retains a different amount of solar radiation → "
+                "the climate changes (47.2.29).",
                 "**Ecotourism**: millions of people spend billions of dollars a year to vacation in natural "
                 "settings, and many tropical countries offer “ecotours”; guided tours of a forest are more "
                 "profitable than destroying it (47.2.30).",
@@ -1396,10 +1472,12 @@ QUICK_GUIDE[47] = {
                 "harvests).",
             ]),
             {"check": [
-                ("Which plant gives drugs for childhood leukemia?", "The rosy periwinkle (47.2.18)."),
+                ("Which plant gives drugs for childhood leukemia?",
+                 "The rosy periwinkle: an example of medicinal (direct) value (47.2.18)."),
                 ("Ladybugs eating aphids on a farm: what is this called, and which value is it?",
                  "Biological control; agricultural (direct) value (47.2.20–21)."),
-                ("How do forests reduce flooding?", "They soak up rain and release it slowly (47.2.27)."),
+                ("How do forests reduce flooding?",
+                 "They soak up rain and keep releasing it for days or weeks after the rain stops (47.2.27)."),
                 ("Why are decomposers worth protecting, although nobody pays them?",
                  "Waste recycling is an indirect value: without decomposition, waste would soon cover Earth (47.2.24, 47.2.26)."),
                 ("How does the number of plant species affect a community?",
@@ -1410,9 +1488,9 @@ QUICK_GUIDE[47] = {
             {"big": "Five causes drive extinction, in this order: habitat loss, exotic species, pollution, "
                     "overexploitation and disease. Many species face more than one."},
             ("The ranking", [
-                "Habitat loss 85%, exotic species 50%, pollution 24%, overexploitation 17%, disease 3% of "
-                "imperiled U.S. species. The percentages add up to more than 100% because most species face "
-                "more than one threat (47.3.33, 47.3.35).",
+                "In a study of imperiled U.S. species, habitat loss affected 85% of them, exotic species 50%, "
+                "pollution 24%, overexploitation 17% and disease 3%. The percentages add up to more than 100% "
+                "because most species face more than one threat (47.3.33, 47.3.35).",
             ]),
             {"fig": (47, 35), "caption": "Threats to wildlife ranked (a), then what habitat loss looks like: roads "
                                          "cutting a rain forest into patches (c)."},
@@ -1441,15 +1519,15 @@ QUICK_GUIDE[47] = {
             ("Pollution", [
                 "Any environmental contaminant that harms living things is **pollution**, the third main cause "
                 "of extinction (47.3.39).",
-                "**Acid deposition**: sulfur dioxide (from power plants) and nitrogen oxides (from car exhaust) "
-                "form acids that fall wet or dry, sometimes far away. They weaken trees and kill small "
-                "invertebrates and decomposers; many northern U.S. lakes are lifeless (47.3.40; p. 891).",
-                "**Eutrophication**: nutrient runoff (farms, lawns, sewage plants) feeds an **algal bloom**, a "
-                "thick green layer of algae. When the algae die, decomposers use up the oxygen, and fish die "
-                "(47.3.41).",
-                "**Ozone depletion**: chlorine from CFCs (e.g. Freon from old refrigerators) destroys the ozone in "
-                "the stratosphere, which shields Earth from UV rays. It harms crops, trees, plankton and the "
-                "immune system (47.3.42).",
+                "**Acid deposition**: sulfur dioxide (from power plants) and nitrogen oxides (from car exhaust) → "
+                "react with water in the air → acids → fall wet or dry, sometimes far away → trees weaken; small "
+                "invertebrates and decomposers die → many northern U.S. lakes are lifeless (47.3.40; p. 891).",
+                "**Eutrophication**: nutrient runoff (farms, lawns, sewage plants) → an **algal bloom**, a thick "
+                "green layer of algae → the algae die → decomposers use up the oxygen → fish and other aquatic "
+                "organisms die (47.3.41).",
+                "**Ozone depletion**: CFCs (e.g. Freon from old refrigerators) release chlorine → it destroys the "
+                "ozone in the stratosphere that shields Earth from UV rays → more UV reaches the surface → harm "
+                "to crops, trees, plankton and the immune system (47.3.42).",
                 "Synthetic organic chemicals such as nonylphenols mimic hormones: young salmon exposed to them "
                 "couldn't make the switch from fresh to salt water (47.3.43).",
             ]),
@@ -1466,8 +1544,8 @@ QUICK_GUIDE[47] = {
             ("Overexploitation", [
                 "Taking more individuals from a wild population than can be naturally replaced is "
                 "**overexploitation** (47.3.46).",
-                "It feeds a **positive feedback cycle**: the fewer left, the more each is worth, and the stronger "
-                "the push to catch the last ones. Poaching becomes very profitable (47.3.46).",
+                "It feeds a **positive feedback cycle**: fewer left → each is worth more → a stronger push to "
+                "catch the last ones → even fewer left. Poaching becomes very profitable (47.3.46).",
                 "**CITES** (1973) is the international agreement that keeps trade from threatening species' "
                 "survival (47.3.46).",
                 "Examples: poached tigers (a Siberian tiger is worth over $500,000); 11 of 15 major ocean fishing "
@@ -1494,11 +1572,14 @@ QUICK_GUIDE[47] = {
                 "(the slide 47.3.40 puts both in exhaust).",
             ]),
             {"check": [
-                ("What is the leading cause of extinction?", "Habitat loss (47.3.33)."),
+                ("What is the leading cause of extinction?",
+                 "Habitat loss: it affects about 85% of imperiled U.S. species (47.3.33)."),
                 ("Why do exotic species do so much harm on islands?",
                  "Island species are closely adapted to one another and compete poorly with newcomers (47.3.38)."),
-                ("How does eutrophication kill fish?",
-                 "Algae bloom and die; decomposers use up the oxygen (47.3.41)."),
+                ("You see a thick green layer on a lake after heavy fertilizer runoff. What is happening, and why "
+                 "do the fish die?",
+                 "Eutrophication: the extra nutrients feed an algal bloom; when the algae die, decomposers use up "
+                 "the oxygen, and the fish die (47.3.41)."),
                 ("What is the positive feedback cycle of overexploitation?",
                  "The rarer a species, the more valuable it is, so the more it is hunted (47.3.46)."),
                 ("Where do the gases behind acid deposition come from?",
@@ -1527,6 +1608,8 @@ QUICK_GUIDE[47] = {
                 "Protecting one species protects others: the Greater Yellowstone Ecosystem was drawn to save "
                 "grizzlies, and old-growth forests of the Pacific Northwest are spared for the northern spotted "
                 "owl (47.4.51, 47.4.52).",
+                "Pattern: these techniques protect many species at once by protecting habitat: hotspots, a "
+                "keystone species' range, whole landscapes, large patches with little edge (47.4.49, 47.4.52–53).",
             ]),
             {"fig": (47, 51), "caption": "Protecting one species protects others: a grizzly bear with its cub (a); the old-growth "
                                          "forest of the northern spotted owl (b)."},
@@ -1541,15 +1624,16 @@ QUICK_GUIDE[47] = {
             ]),
             ("Landscapes and edges", [
                 "Large animals like the grizzly need the connected ecosystems of their whole range: a landscape. "
-                "Protecting it helps the other wildlife there (47.4.52).",
+                "Protecting it is often good for the other wildlife there too (47.4.52).",
                 "An **edge** is the transition from one habitat to another, e.g. where a forest meets farm fields "
                 "(47.4.53).",
                 "Edge habitat differs from the interior: forest edges are brighter, warmer, drier and windier, "
                 "with more vines, shrubs and weeds. That is the **edge effect** (47.4.53).",
                 "Edges cut down the habitat typical of the ecosystem, and creating them can harm wildlife through "
                 "habitat fragmentation and its serious impact on population sizes (47.4.53).",
-                "Why it matters: the smaller the patch, the bigger its share of edge, from about 31% to 89% in "
-                "the figure (47.4.54).",
+                "Why smaller patches suffer more: the edge is a strip of the same depth all around the border, so "
+                "the smaller the patch, the bigger the share that is edge: about 31% to 89% in the figure "
+                "(47.4.54).",
                 "Example: brown-headed cowbirds feed in open farmland and lay their eggs in songbirds' nests at the "
                 "forest edge; the bigger cowbird chick gets most of the food. Cowbirds gain, songbirds lose "
                 "(47.4.54; p. 895).",
@@ -1572,13 +1656,17 @@ QUICK_GUIDE[47] = {
                 "A smaller patch has more edge, not less.",
             ]),
             {"check": [
-                ("A species whose extinction would cause more extinctions is a ...?", "Keystone species (47.4.49)."),
+                ("A species whose extinction would cause more extinctions is a ...?",
+                 "Keystone species: it influences the viability of its community, like the grizzly bear "
+                 "(47.4.49)."),
                 ("Charismatic species, such as pandas, that move the public to protect biodiversity are ... species?",
                  "Flagship species; the slide misprints it as “flagstone” (47.4.49)."),
                 ("What is a metapopulation?",
-                 "A large population split into small isolated ones by fragmentation (47.4.50)."),
-                ("Name two differences between a forest's edge and its interior.",
-                 "The edge is brighter, warmer, drier and windier, with more vines, shrubs and weeds (47.4.53)."),
+                 "A large population split by habitat fragmentation into small, isolated populations, like the "
+                 "grizzly bears (47.4.50)."),
+                ("You walk from a farm field into a forest. How is the forest's edge different from its interior?",
+                 "The edge is brighter, warmer, drier and windier, with more vines, shrubs and weeds: the edge "
+                 "effect (47.4.53)."),
                 ("Give the three principles of restoration ecology.",
                  "Start soon; mimic natural processes; aim for sustainable development (47.4.55)."),
             ]},
