@@ -77,6 +77,10 @@ The full how-to (workflow for a new chapter, data fields, figure rules, verifica
 - If something I ask for is impractical or much harder than it looks, say so and suggest the alternative rather than half-doing it (as with page-based index codes, Oct 29).
 - Equal quality across chapters and a final deep review before reporting apply to everything you make for me (printed notes, speaker notes, study guides), not just the printed notes (Nov 4).
 - In the report, say what changed, what you found that's still open, and anything worth asking the professor.
+- **Slide decks** (my request, Nov 30): find a fitting template online and build the PowerPoint from its standard components instead of designing one from scratch. Credit the template the way its license asks.
+- **Slides and script work as a pair** (my request, Nov 30): the deck and the talk must complement each other so someone who has never studied the topic can follow it. Slide titles state the point in a short sentence (assertion-evidence design), slide text stays short phrases plus the key terms, and the script explains every term on each slide in the order the slide shows it, with a hook at the start and a recap at the end (Mayer: conversational style, signaling; redundancy).
+- **The deck stands on its own** (my request, Nov 30): no textbook chapter tags like "(Ch 44.3)" on slides or "Chapter N" in the script; keep the course terms, each explained in plain words, and cite the textbook only in the references.
+- **Human-sounding writing** (my request, Nov 30): the PowerPoint must sound like a person wrote it, not like AI slop. Use the humanizer skill for it (`~/.claude/skills/humanizer`, from github.com/blader/humanizer, based on Wikipedia's "Signs of AI writing").
 
 ## Slide speaker notes ("do the notes thing for chapter N")
 
@@ -174,3 +178,20 @@ I read the slides in PowerPoint and handwrite notes on my iPad (OneNote, exporte
   - checksums before and after of every file that must stay untouched (the originals, any deck open in PowerPoint, decks not being rebuilt)
   - `qlmanage -t -s 800 -o <scratch dir> "<deck>"` renders a thumbnail with macOS Quick Look, not PowerPoint
 - Only if I ask for a PowerPoint check: copy the deck into `~/Library/Containers/com.microsoft.Powerpoint/Data/` (PowerPoint is sandboxed), open it with `osascript` wrapped in a time limit (`perl -e 'alarm 60; exec @ARGV' osascript ...`, since PowerPoint can hang if a dialog is open), close it without saving, and delete the copy.
+
+## Ecosystem project (Unit 5, Ch 44-47)
+
+- Ecosystem: the **Florida Everglades** (my choice, Nov 30, on Claude's recommendation as the easiest to build and to present). The assignment is in `rubric.txt` and `Eco Project Brainstorming Worksheet.docx`: the worksheet, then a PowerPoint (at least 8 slides, citing 3 sources), then a 5-10 minute Canvas Studio video. AI is allowed for every part, but I record the video myself, explaining without reading the slides.
+- Files are in `Ecosystem Project/`:
+  - `Eco Project Brainstorming Worksheet (filled).docx` (a copy; the original stays untouched)
+  - `Everglades Conservation Project.pptx`: 23 slides on the free SlidesCarnival template "Woodville" (CC BY), with its fonts switched from Kalam and Merriweather to Cambria and Calibri. Slide 3 is a simple map of how the water moves (Lake Okeechobee, the River of Grass, Florida Bay), since the Everglades, its nickname and the lake were confusing without it. The speaker notes are the video script, and the references slide credits the template.
+  - The video script: the latest version is in `build/script_final.py` and in an Apple Note titled "Everglades video script", so I can read it on my iPhone (my choice, Nov 30). It's about 2,080 words, roughly 13 minutes at 155 wpm. Sentences that are safe to skip are marked [SKIP: ...] in the note (`SKIP_IF_LONG`, my request, Nov 30), and dropping all of them brings it to about 10 minutes. Clarity and ease of understanding come before the 5 to 10 minute limit (my choice, Nov 30). Don't update the PowerPoint for script changes unless I ask (Nov 30). `Video Script.docx`, the cheat sheet and the deck's speaker notes still hold the earlier 1,390-word version. It sounds spoken and energetic, explains every term for someone new to the topic, and follows the humanizer rules. Rewritten later on Nov 30 at my request to be easier to follow by ear and more human, based on research on how people learn from spoken explanations. The rules and sources are in `build/SCRIPT_RULES.md`; follow them and keep them updated. Edit the text in `build/script_final.py`, then update the Apple Note. Rebuild the deck notes, script doc and cheat sheet only when I ask.
+  - `Video Cheat Sheet.docx` (one page)
+- To rebuild, use `Ecosystem Project/build/` with a python-pptx and python-docx venv and the pptx skill's scripts:
+  - `structure_from_template.py <build/template/woodville-free-presentation-template.pptx> <work dir> <pptx skill scripts dir> <struct.pptx>` copies and orders the template's own slides
+  - `fill_template_deck.py <struct.pptx> <build/img> <out.pptx>` writes the text, photos and notes (notes from `script_final.py`)
+  - `update_deck_notes.py <deck.pptx> <out.pptx>` rewrites only the speaker notes from `script_final.py`. Use it when I've edited the deck in PowerPoint (e.g. my name on slide 1), so a full rebuild doesn't overwrite my edits.
+  - `make_script_doc.py <out.docx>` writes the script document
+  - `fill_worksheet.py <original worksheet> <out.docx> <build dir>`; the answers are in `worksheet_answers.py`
+  - `make_cheatsheet.py <out.docx>`
+- Photos are public-domain NPS images from Wikimedia Commons (`credits.json`).

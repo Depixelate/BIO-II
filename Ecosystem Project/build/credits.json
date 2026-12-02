@@ -1,0 +1,29 @@
+{
+ "mangrove_rog": {
+  "title": "Mangroves in river of grass, NPSphoto, G.Gardner (9100073589).jpg",
+  "license": "Public domain",
+  "artist": "Everglades NPS from Homestead, Florida, United States",
+  "page": "https://commons.wikimedia.org/wiki/File:Mangroves_in_river_of_grass,_NPSphoto,_G.Gardner_(9100073589).jpg",
+  "file": "img/mangrove_rog.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "python": {
+  "title": "Burmese Python, NPSPhoto, Rodney Cammauf (8721514008).jpg",
+  "license": "Public domain",
+  "artist": "Everglades NPS from Homestead, Florida, United States",
+  "page": "https://commons.wikimedia.org/wiki/File:Burmese_Python,_NPSPhoto,_Rodney_Cammauf_(8721514008).jpg",
+  "file": "img/python.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "encroach": {
+  "title": "Encroaching Mangrove, NPSphoto, G.Gardner (9101086129).jpg",
+  "license": "Public domain",
+  "artist": "Everglades NPS from Homestead, Florida, United States",
+  "page": "https://commons.wikimedia.org/wiki/File:Encroaching_Mangrove,_NPSphoto,_G.Gardner_(9101086129).jpg",
+  "file": "img/encroach.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "template": {
+  "title": "Woodville (SlidesCarnival)",
+  "license": "Creative Commons Attribution (CC BY)",
+  "page": "https://www.slidescarnival.com/template/woodville-free-presentation-template/4398",
+  "file": "template/woodville-free-presentation-template.pptx"
+ }
+}
